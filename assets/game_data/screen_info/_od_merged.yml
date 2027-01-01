@@ -4234,10 +4234,10 @@
   - area_name: 预备编队
     area_type: text
     pc_rect:
-    - 679
+    - 640
     - 24
-    - 825
-    - 71
+    - 890
+    - 80
     text: 预备编队
     lcs_percent: 0.5
   - area_name: 主战编队
@@ -4265,10 +4265,10 @@
     area_type: text
     id_mark: true
     pc_rect:
-    - 1633
+    - 1600
     - 998
-    - 1811
-    - 1052
+    - 1856
+    - 1058
     text: 开始挑战
     lcs_percent: 0.5
   - area_name: 代理人列表
