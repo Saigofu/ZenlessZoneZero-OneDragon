@@ -20,10 +20,10 @@ area_list:
 - area_name: 按钮-挑战-确认
   id_mark: false
   pc_rect:
-  - 882
-  - 604
-  - 1076
-  - 650
+  - 860
+  - 600
+  - 1100
+  - 685
   text: 确认
   lcs_percent: 1.0
   template_sub_dir: ''
