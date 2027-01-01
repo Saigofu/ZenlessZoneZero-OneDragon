@@ -1,0 +1,50 @@
+name: Release English version
+
+# 取原项目最新的完整包，覆盖本分支的程序文件后在本仓库发布；只手动触发
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      UPSTREAM: OneDragon-Anything/ZenlessZoneZero-OneDragon
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download the official package
+        run: |
+          tag=$(gh release view --repo "$UPSTREAM" --json tagName --jq .tagName)
+          echo "UPSTREAM_TAG=$tag" >> "$GITHUB_ENV"
+          gh release download "$tag" --repo "$UPSTREAM" --pattern '*WithRuntime-Full.zip' --output "$RUNNER_TEMP/official.zip"
+
+      - name: Put the English files on top
+        run: |
+          work="$RUNNER_TEMP/work"
+          7z x -y -o"$work" "$RUNNER_TEMP/official.zip" > /dev/null
+          exe=$(find "$work" -maxdepth 3 -name 'OneDragon-RuntimeLauncher.exe' | head -n 1)
+          test -n "$exe"
+          root=$(dirname "$exe")
+          git archive HEAD src assets config/repository.yml LICENSE | tar -x -C "$root"
+          name="ZenlessZoneZero-OneDragon-${UPSTREAM_TAG}-English.zip"
+          (cd "$work" && 7z a -tzip -mcu=on "$RUNNER_TEMP/$name" . > /dev/null)
+          echo "ASSET=$RUNNER_TEMP/$name" >> "$GITHUB_ENV"
+
+      - name: Publish the release
+        run: |
+          # 标签刻意不以 v 开头：避免触发原项目的构建流程，也不会被程序当成版本号
+          tag="english-${UPSTREAM_TAG}-${GITHUB_RUN_NUMBER}"
+          cat > "$RUNNER_TEMP/notes.md" <<NOTES
+          Unofficial English build, based on the official ${UPSTREAM_TAG} package.
+
+          **Install:** download the zip below, extract it to a simple folder (for example \`D:\\OneDragon\`) and run \`OneDragon-RuntimeLauncher.exe\`. The program updates itself from this fork on every start.
+
+          **Still being tested.** Only a few tasks are confirmed with the English game. Hollow Zero still expects Chinese text and will probably fail. Some third-party plugins and launcher messages are still in Chinese.
+
+          **Use at your own risk.** Automation can break the game's terms of service and your account may be banned.
+          NOTES
+          gh release create "$tag" "$ASSET" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "English ${UPSTREAM_TAG} (build ${GITHUB_RUN_NUMBER})" --notes-file "$RUNNER_TEMP/notes.md" --latest
