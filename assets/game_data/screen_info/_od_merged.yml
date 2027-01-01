@@ -3159,7 +3159,7 @@
   - area_name: 藏品
     area_type: text
     pc_rect:
-    - 602
+    - 520
     - 24
     - 850
     - 72

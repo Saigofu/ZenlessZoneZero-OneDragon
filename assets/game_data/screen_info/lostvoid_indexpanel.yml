@@ -20,7 +20,7 @@ area_list:
 - area_name: 藏品
   id_mark: false
   pc_rect:
-  - 602
+  - 520
   - 24
   - 850
   - 72
