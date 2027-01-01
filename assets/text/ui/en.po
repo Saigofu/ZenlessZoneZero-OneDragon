@@ -5984,3 +5984,93 @@ msgstr "Failed to load base image: {}"
 
 msgid "加载第二张图失败: {}"
 msgstr "Failed to load second image: {}"
+
+msgid "完成每周8000积分奖励"
+msgstr "Finish the weekly 8000-point reward"
+
+msgid "刷满每周业绩点"
+msgstr "Max out the weekly evaluation points"
+
+msgid "刷满每周丁尼"
+msgstr "Max out the weekly Dennies"
+
+msgid "完成配置的每周计划次数"
+msgstr "Finish the configured weekly runs"
+
+msgid "战线肃清"
+msgstr "Frontline Purge"
+
+msgid "特遣调查"
+msgstr "Special Investigation"
+
+msgid "矩阵行动"
+msgstr "Operation Matrix"
+
+msgid "千夏"
+msgstr "Sunna"
+
+msgid "叶瞬光"
+msgstr "Ye Shunguang"
+
+msgid "蕾米埃尔"
+msgstr "Remielle"
+
+msgid "异常·击破"
+msgstr "Anomaly · Stun"
+
+msgid "成就-空洞金融大亨"
+msgstr "Achievement - Hollow Tycoon"
+
+msgid "终结"
+msgstr "Ultimate"
+
+msgid "绝境"
+msgstr "Desperate Straits"
+
+msgid "默认-成就模式"
+msgstr "Default - Achievement mode"
+
+msgid "默认-专属空洞-简"
+msgstr "Default - Dedicated Hollow - Jane"
+
+msgid "默认-专属空洞-艾莲"
+msgstr "Default - Dedicated Hollow - Ellen"
+
+msgid "默认-以太"
+msgstr "Default - Ether"
+
+msgid "攻其不备战略"
+msgstr "Surprise Attack strategy"
+
+msgid "抢占先机战略"
+msgstr "First Move strategy"
+
+msgid "迅刃连击战略"
+msgstr "Swift Blade Combo strategy"
+
+msgid "鸣徽狂热战略"
+msgstr "Resonium Frenzy strategy"
+
+msgid "秘宝猎人战略"
+msgstr "Treasure Hunter strategy"
+
+msgid "全副武装战略"
+msgstr "Fully Armed strategy"
+
+msgid "经商友好战略"
+msgstr "Trade Friendly strategy"
+
+msgid "养精蓄锐战略"
+msgstr "Rest and Recharge strategy"
+
+msgid "狡黠盗洞战略"
+msgstr "Sly Burrow strategy"
+
+msgid "固守阵线战略"
+msgstr "Hold the Line strategy"
+
+msgid "舍生陷阵战略"
+msgstr "All-out Charge strategy"
+
+msgid "呼朋引伴战略"
+msgstr "Call for Friends strategy"
