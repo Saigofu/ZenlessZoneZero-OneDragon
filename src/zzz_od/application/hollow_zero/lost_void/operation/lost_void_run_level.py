@@ -189,6 +189,10 @@ class LostVoidRunLevel(ZOperation):
         """
         if self.region_type == LostVoidRegionType.ENTRY:
             return self.round_success('非战斗区域')
+        # 出生点离敌人和目标太远时 自动战斗不会移动 转视角也可能看不到图标 所以先向前走几步
+        # 挚交会谈有自己的开局走位
+        if self.region_type != LostVoidRegionType.FRIENDLY_TALK:
+            self.ctx.controller.move_w(press=True, press_time=1.2, release=True)
         # 红色战斗识别不准 目前都从非战斗区域开始处理
         # 游戏1.6版本更新后 战斗层可能出现代理人 导致直接跳过战斗 交互感叹号即可领取奖励 因此统一从非战斗区域开始处理
         if self.region_type == LostVoidRegionType.COMBAT_RESONIUM:
