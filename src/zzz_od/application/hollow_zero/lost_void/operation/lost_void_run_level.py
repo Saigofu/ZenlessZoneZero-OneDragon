@@ -1,3 +1,4 @@
+import re
 import time
 from typing import ClassVar
 
@@ -132,6 +133,7 @@ class LostVoidRunLevel(ZOperation):
         self.reward_eval_found: bool = False  # 挑战结果中可以识别到业绩点
         self.reward_dn_found: bool = False  # 挑战结果中可以识别到丁尼
         self.click_challenge_confirm: bool = False  # 点击了挑战确认
+        self.bubble_approach_times: int = 0  # 本层朝对话气泡靠近的次数
         self.boss_pre_battle: bool = self.region_type == LostVoidRegionType.BOSS  # 终结之役正式开战前的交互阶段
 
         self.room_inited_times: int = 0  # 挚交会谈需要初始化两次
@@ -152,6 +154,7 @@ class LostVoidRunLevel(ZOperation):
     def wait_loading(self) -> OperationRoundResult:
         if self.ctx.lost_void.in_normal_world(self.last_screenshot):
             self.room_inited_times = 0
+            self.bubble_approach_times = 0
             return self.round_success('大世界')
 
         # 1. 在精英怪后 点击完挑战结果后 加载挚交会谈前 可能会弹出奖励
@@ -397,6 +400,20 @@ class LostVoidRunLevel(ZOperation):
                 screenshot_time=self.last_screenshot_time,
                 end_boss_pre_battle=self.boss_pre_battle,
             )
+
+        # 目标常被邦布的对话气泡盖住 气泡所在处就是目标附近 朝它走过去
+        if str_utils.is_english_game() and self.bubble_approach_times < 6:
+            bubble_x = self.find_bangboo_bubble_x(self.last_screenshot)
+            if bubble_x is not None:
+                self.bubble_approach_times += 1
+                diff_x = bubble_x - self.ctx.controller.standard_width / 2
+                if abs(diff_x) > 200:
+                    log.info('看到对话气泡 转向气泡')
+                    self.ctx.controller.turn_by_distance(max(-150, min(150, int(diff_x * 0.2))))
+                else:
+                    log.info('看到对话气泡 朝气泡前进')
+                    self.ctx.controller.move_w(press=True, press_time=1, release=True)
+                return self.round_wait(status='靠近对话气泡', wait=0.5)
 
         # 没找到目标 转动
         self.ctx.controller.turn_by_distance(-200)
@@ -763,6 +780,21 @@ class LostVoidRunLevel(ZOperation):
 
         # 交互后 可能出现了后续的交互
         return self.round_retry(status='未知画面', wait_round_time=1)
+
+    def find_bangboo_bubble_x(self, screen: MatLike) -> int | None:
+        """
+        查找邦布的英文对话气泡(En-nah~ ...)
+
+        Args:
+            screen: 游戏画面 RGB
+
+        Returns:
+            int | None: 气泡中心的横坐标 没有气泡时为 None
+        """
+        for text, mrl in self.ctx.ocr.run_ocr(screen).items():
+            if mrl.max is not None and re.search(r'nah\s*[-~]', text, re.IGNORECASE):
+                return mrl.max.center.x
+        return None
 
     def try_talk(self, screen: MatLike) -> OperationRoundResult | None:
         """
