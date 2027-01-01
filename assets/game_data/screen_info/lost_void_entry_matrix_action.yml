@@ -8,7 +8,7 @@ area_list:
   pc_rect:
   - 960
   - 156
-  - 1161
+  - 1345
   - 256
   text: 矩阵行动
   lcs_percent: 0.5

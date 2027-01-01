@@ -213,3 +213,30 @@ msgstr "Pepper Latte (Mild)"
 
 msgid "新艾利都特调"
 msgstr "New Eridu Special"
+
+msgid "迷失之地"
+msgstr "Lost Void"
+
+msgid "悬赏委托"
+msgstr "Commission"
+
+msgid "周期"
+msgstr "Periodic"
+
+msgid "常规"
+msgstr "Standard"
+
+msgid "下一步"
+msgstr "Next"
+
+msgid "矩阵行动"
+msgstr "Operation Matrix"
+
+msgid "前往挑战"
+msgstr "Challenge Now"
+
+msgid "探索收集"
+msgstr "Collection"
+
+msgid "街区"
+msgstr "City"

@@ -20,10 +20,10 @@ area_list:
 - area_name: 按钮-悬赏委托
   id_mark: false
   pc_rect:
-  - 1181
+  - 1145
   - 19
-  - 1346
-  - 65
+  - 1376
+  - 82
   text: 悬赏委托
   lcs_percent: 0.5
   template_sub_dir: ''

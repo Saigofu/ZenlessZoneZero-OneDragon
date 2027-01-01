@@ -3525,10 +3525,10 @@
   - area_name: 按钮-悬赏委托
     area_type: text
     pc_rect:
-    - 1181
+    - 1145
     - 19
-    - 1346
-    - 65
+    - 1376
+    - 82
     text: 悬赏委托
     lcs_percent: 0.5
   - area_name: 按钮-悬赏委托-全部领取
@@ -3594,7 +3594,7 @@
     pc_rect:
     - 960
     - 156
-    - 1161
+    - 1345
     - 256
     text: 矩阵行动
     lcs_percent: 0.5
@@ -3689,17 +3689,17 @@
     pc_rect:
     - 745
     - 233
-    - 907
-    - 288
+    - 1135
+    - 295
     text: 矩阵行动
     lcs_percent: 0.5
   - area_name: 按钮-前往挑战
     area_type: text
     pc_rect:
-    - 1142
+    - 1095
     - 746
-    - 1384
-    - 809
+    - 1440
+    - 815
     text: 前往挑战
     lcs_percent: 0.5
     goto_list:
