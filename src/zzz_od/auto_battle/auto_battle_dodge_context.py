@@ -235,6 +235,7 @@ class AutoBattleDodgeContext:
         self._check_audio_interval: float = 0.02
 
         # 上一次识别的时间
+        self._last_flash_log_time: float = 0  # 上一次记录闪避提示日志的时间
         self._last_check_dodge_time: float = 0
         self._last_check_audio_time: float = 0
 
@@ -292,6 +293,7 @@ class AutoBattleDodgeContext:
         # 上一次识别的时间
         self._last_check_dodge_time = 0
         self._last_check_audio_time = 0
+        self._last_flash_log_time = 0
 
         # 异步加载音频模板
         _dodge_check_executor.submit(self.init_audio_template)
@@ -423,6 +425,11 @@ class AutoBattleDodgeContext:
 
             should_dodge = state_name is not None
             if should_dodge:
+                # 用于从日志确认闪光是否被识别到 限频避免逐帧刷屏
+                if screenshot_time - self._last_flash_log_time >= 1:
+                    self._last_flash_log_time = screenshot_time
+                    source = {1: 'red flash', 2: 'yellow flash'}.get(result.class_idx, 'sound')
+                    log.info(f'Dodge cue detected: {source}')
                 self.ctx.auto_battle_context.state_record_service.update_state(StateRecord(state_name, screenshot_time))
 
             return should_dodge
