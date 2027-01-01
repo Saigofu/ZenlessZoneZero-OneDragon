@@ -34,18 +34,19 @@ The translation is still being tested.
 
 ## Install
 
-There is no separate download for this fork yet. You use the official package and point it at this repository.
-
-1. Open the [official releases page](https://github.com/OneDragon-Anything/ZenlessZoneZero-OneDragon/releases) and, under **Assets**, download the file ending in **`WithRuntime-Full.zip`**.
+1. Open the [latest release of this fork](https://github.com/Saigofu/ZenlessZoneZero-OneDragon/releases/latest) and, under **Assets**, download the file ending in **`-English.zip`**.
 2. Extract it to a simple folder, for example `D:\OneDragon`. Avoid spaces and special characters in the path.
-3. **Before opening the program**, open [`config/repository.yml`](../config/repository.yml) from this fork and click **Download raw file** (the arrow icon at the top right of the file).
-4. Copy the downloaded `repository.yml` into the `config` folder of the program and choose **Replace**.
-5. Run `OneDragon-RuntimeLauncher.exe`. On start it downloads the English version from this fork. This needs an internet connection.
-6. In the program, open **Accounts**, set **Game Path** to your `ZenlessZoneZero.exe` and check that **Game Language** is **English**.
+3. Run `OneDragon-RuntimeLauncher.exe`. On start it updates itself from this fork, which needs an internet connection.
+4. In the program, open **Accounts**, set **Game Path** to your `ZenlessZoneZero.exe` and check that **Game Language** is **English**.
 
 ### Already using the official program?
 
-Do steps 3 to 5 with your current folder. Close the program first. Local changes to program files are overwritten by the update.
+You can keep your current folder and settings instead of downloading again:
+
+1. Close the program.
+2. Open [`config/repository.yml`](../config/repository.yml) from this fork and click **Download raw file** (the arrow icon at the top right of the file).
+3. Copy it into the `config` folder of the program and choose **Replace**.
+4. Run `OneDragon-RuntimeLauncher.exe`. Local changes to program files are overwritten by the update.
 
 If you turned automatic code updates off before, turn them on again, or the English version will not be downloaded.
 
