@@ -6,10 +6,10 @@ area_list:
 - area_name: 预备编队
   id_mark: false
   pc_rect:
-  - 679
+  - 640
   - 24
-  - 825
-  - 71
+  - 890
+  - 80
   text: 预备编队
   lcs_percent: 0.5
   template_sub_dir: ''
@@ -62,10 +62,10 @@ area_list:
 - area_name: 按钮-开始挑战
   id_mark: true
   pc_rect:
-  - 1633
+  - 1600
   - 998
-  - 1811
-  - 1052
+  - 1856
+  - 1058
   text: 开始挑战
   lcs_percent: 0.5
   template_sub_dir: ''

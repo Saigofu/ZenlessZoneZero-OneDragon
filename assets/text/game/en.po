@@ -306,3 +306,9 @@ msgstr "Bangboo Store"
 
 msgid "挚交会谈"
 msgstr "Friendly Talk"
+
+msgid "开始挑战"
+msgstr "Start Challenge"
+
+msgid "代理人"
+msgstr "Agent"
