@@ -35,7 +35,18 @@ from zzz_od.application.hollow_zero.lost_void.operation.lost_void_move_by_det im
 )
 from zzz_od.auto_battle.auto_battle_dodge_context import YoloStateEventEnum
 from zzz_od.context.zzz_context import ZContext
-from zzz_od.game_data.agent import CommonAgentStateEnum
+from zzz_od.game_data.agent import AgentEnum, CommonAgentStateEnum
+
+# 英文游戏的鸣徽分类 -> 配置里的中文分类
+_EN_CATEGORY: dict[str, str] = {
+    'attack': '强袭',
+    'stun': '击破',
+    'anomaly': '异常',
+    'support': '支援',
+    'defense': '防护',
+    'rupture': '命破',
+    'general': '通用',
+}
 
 
 class LostVoidContext:
@@ -543,11 +554,12 @@ class LostVoidContext:
             if len(category) == 0:
                 category = raw_category
 
-            return LostVoidArtifact(category=category, name=raw_name, level='?'), True
+            return LostVoidArtifact(category=self.to_config_category(category), name=raw_name, level='?'), True
 
         # 卡牌界面常见主标题样式：`「xxx」yyy`
         # 该结构应视为主选名称，而不是无详情说明文本。
-        quote_match = re.match(r'^「(.+?)」\s*(.+)$', text)
+        # 英文游戏使用半角或弯引号
+        quote_match = re.match(r'^[「"“](.+?)[」"”]\s*(.+)$', text)
         if quote_match is not None:
             title = quote_match.group(1).strip()
             suffix = quote_match.group(2).strip()
@@ -583,6 +595,23 @@ class LostVoidContext:
             -right.rect.center.y,
         )
         return right if right_score > left_score else left
+
+    @staticmethod
+    def to_config_category(category: str) -> str:
+        """
+        把英文游戏里的分类名转回配置使用的中文分类名，认不出的原样返回。
+
+        代理人专属分类按 agent_id 匹配，因为 agent_id 就是代理人的英文名。
+        """
+        key = re.sub(r'[^a-z]', '', category.lower())
+        if len(key) == 0:
+            return category
+        if key in _EN_CATEGORY:
+            return _EN_CATEGORY[key]
+        for agent in AgentEnum:
+            if key == agent.value.agent_id.replace('_', ''):
+                return agent.value.agent_name
+        return category
 
     @staticmethod
     def _normalize_category_text(category: str) -> str:

@@ -6,9 +6,9 @@ area_list:
 - area_name: 标题-挑战结果
   id_mark: true
   pc_rect:
-  - 581
+  - 200
   - 24
-  - 1354
+  - 1720
   - 289
   text: 挑战结果
   lcs_percent: 0.5

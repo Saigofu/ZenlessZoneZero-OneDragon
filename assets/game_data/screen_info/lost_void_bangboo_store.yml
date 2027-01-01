@@ -8,8 +8,8 @@ area_list:
   pc_rect:
   - 192
   - 22
-  - 290
-  - 78
+  - 300
+  - 80
   text: 详情
   lcs_percent: 0.5
   template_sub_dir: ''

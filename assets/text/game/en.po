@@ -240,3 +240,69 @@ msgstr "Collection"
 
 msgid "街区"
 msgstr "City"
+
+msgid "前往"
+msgstr "Go"
+
+msgid "周期征讨"
+msgstr "Periodic Conquest"
+
+msgid "确定"
+msgstr "Confirm"
+
+msgid "完成"
+msgstr "Complete"
+
+msgid "详情"
+msgstr "Details"
+
+msgid "刷新"
+msgstr "Refresh"
+
+msgid "购买"
+msgstr "Buy"
+
+msgid "携带"
+msgstr "Equip"
+
+msgid "挑战结果"
+msgstr "Challenge Results"
+
+msgid "图例详情"
+msgstr "Legend Details"
+
+msgid "藏品"
+msgstr "Artifacts"
+
+msgid "战斗-鸣徽"
+msgstr "Combat - Resonium"
+
+msgid "战斗-武备"
+msgstr "Combat - Gear"
+
+msgid "战斗-硬币"
+msgstr "Combat - Coins"
+
+msgid "挑战-无伤"
+msgstr "Challenge - Flawless"
+
+msgid "挑战-限时"
+msgstr "Challenge - Time Trial"
+
+msgid "挑战-收割"
+msgstr "Harvest Challenge"
+
+msgid "偶遇事件"
+msgstr "Encounter"
+
+msgid "代价之间"
+msgstr "Price Difference"
+
+msgid "休憩调息"
+msgstr "Rest and Recuperation"
+
+msgid "邦布商店"
+msgstr "Bangboo Store"
+
+msgid "挚交会谈"
+msgstr "Friendly Talk"

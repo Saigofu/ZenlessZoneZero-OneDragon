@@ -21,8 +21,8 @@ area_list:
   id_mark: true
   pc_rect:
   - 86
-  - 1006
-  - 298
+  - 975
+  - 440
   - 1054
   text: 图例详情
   lcs_percent: 0.5

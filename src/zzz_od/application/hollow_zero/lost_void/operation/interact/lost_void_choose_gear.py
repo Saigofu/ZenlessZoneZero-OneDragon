@@ -329,6 +329,7 @@ class LostVoidChooseGear(ZOperation):
             category = raw_category.split('：', 1)[0].split(':', 1)[0].strip()
             if len(category) == 0:
                 category = raw_category
+            category = self.ctx.lost_void.to_config_category(category)
             return LostVoidArtifact(category=category, name=raw_name, level='?', is_gear=True), True
 
         # 武备选择仅接受 [分类]名称 结构，其他OCR结果直接丢弃。

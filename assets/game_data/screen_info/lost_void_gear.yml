@@ -22,7 +22,7 @@ area_list:
   pc_rect:
   - 186
   - 28
-  - 254
+  - 290
   - 74
   text: 详情
   lcs_percent: 0.5

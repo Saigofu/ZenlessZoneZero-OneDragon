@@ -506,6 +506,14 @@ class LostVoidChooseCommon(ZOperation):
                 # 1.5 更新后 武备和普通鸣徽都可能是这个标题
                 self.to_choose_num = 1
 
+        # 英文游戏的标题：(规则, 去空格小写后的正则)
+        english_rule_list: list[tuple[str, str]] = [
+            ('GEAR_BRANCH', r'tacticalprismprogramenhancementpath'),
+            ('CHOOSE_2', r'select(?:resonium[×x*])?2(?:item|card|\.|$)'),
+            ('CHOOSE_1_CARD', r'select1card'),
+            ('CHOOSE_1', r'select(?:resonium[×x*]?)?1(?:item|\.|$)'),
+        ]
+
         # 第一轮：精准匹配（避免“1项”被模糊吸附到“2项”）
         exact_rule_list: list[tuple[str, list[str]]] = [
             ('GEAR_GAIN', ['获得武备']),
@@ -521,7 +529,17 @@ class LostVoidChooseCommon(ZOperation):
         ]
 
         matched_rule = None
+        for rule_id, pattern in english_rule_list:
+            if re.search(pattern, normalized_text.lower()):
+                apply_rule(rule_id)
+                if 'resonium' in normalized_text.lower():
+                    self.to_choose_artifact = True
+                matched_rule = f'english:{rule_id}'
+                break
+
         for rule_id, phrase_list in exact_rule_list:
+            if matched_rule is not None:
+                break
             if any(phrase in normalized_text for phrase in phrase_list):
                 apply_rule(rule_id)
                 matched_rule = f'exact:{rule_id}'

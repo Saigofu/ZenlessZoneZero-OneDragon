@@ -3216,8 +3216,8 @@
     pc_rect:
     - 192
     - 22
-    - 290
-    - 78
+    - 300
+    - 80
     text: 详情
     lcs_percent: 0.5
   - area_name: 按钮-刷新
@@ -3366,9 +3366,9 @@
     area_type: text
     id_mark: true
     pc_rect:
-    - 581
+    - 200
     - 24
-    - 1354
+    - 1720
     - 289
     text: 挑战结果
     lcs_percent: 0.5
@@ -3420,7 +3420,7 @@
     pc_rect:
     - 74
     - 24
-    - 142
+    - 180
     - 80
     text: 详情
     lcs_percent: 0.5
@@ -3451,9 +3451,9 @@
   - area_name: 区域-标题
     area_type: none
     pc_rect:
-    - 760
+    - 560
     - 146
-    - 1156
+    - 1360
     - 220
   - area_name: 迷失之地-TAB
     area_type: template
@@ -3946,7 +3946,7 @@
     pc_rect:
     - 186
     - 28
-    - 254
+    - 290
     - 74
     text: 详情
     lcs_percent: 0.5
@@ -4184,8 +4184,8 @@
     id_mark: true
     pc_rect:
     - 86
-    - 1006
-    - 298
+    - 975
+    - 440
     - 1054
     text: 图例详情
     lcs_percent: 0.5

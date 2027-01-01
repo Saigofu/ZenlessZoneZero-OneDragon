@@ -8,7 +8,7 @@ area_list:
   pc_rect:
   - 74
   - 24
-  - 142
+  - 180
   - 80
   text: 详情
   lcs_percent: 0.5
@@ -62,9 +62,9 @@ area_list:
 - area_name: 区域-标题
   id_mark: false
   pc_rect:
-  - 760
+  - 560
   - 146
-  - 1156
+  - 1360
   - 220
   text: ''
   lcs_percent: 0.5
