@@ -402,6 +402,12 @@ class LostVoidRunLevel(ZOperation):
             self.nothing_times = 0
             return self.round_fail(Operation.STATUS_TIMEOUT)
 
+        # 英文对话气泡很大 会盖住目标图标 退后一步并等气泡消失后再继续找
+        if str_utils.is_english_game() and self.nothing_times in (20, 35):
+            log.info('多次转动未找到目标 后退并等待对话气泡消失')
+            self.ctx.controller.move_s(press=True, press_time=0.5, release=True)
+            return self.round_wait(status='等待气泡消失', wait=4)
+
         # 识别不到目标的时候 判断是否在战斗 转动等待的时候持续识别 否则0.5秒才识别一次间隔太久 很难识别到黄光
         in_battle = self.ctx.lost_void.check_battle_encounter_in_period(0.5)
         if in_battle:
