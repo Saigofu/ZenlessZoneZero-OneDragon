@@ -117,3 +117,57 @@ msgstr "Fantasy Resort"
 
 msgid "芭莱大厦前"
 msgstr "Ballet Twins Road"
+
+msgid "喵吉长官"
+msgstr "Officer Mewmew"
+
+msgid "咖啡店"
+msgstr "Coffee Shop"
+
+msgid "报刊亭"
+msgstr "Newsstand"
+
+msgid "改装店"
+msgstr "Remodeling Shop"
+
+msgid "音像店"
+msgstr "Music Store"
+
+msgid "404演播厅"
+msgstr "404 Television Studio"
+
+msgid "电玩店"
+msgstr "Arcade"
+
+msgid "拉面店"
+msgstr "Noodle Shop"
+
+msgid "玩具店"
+msgstr "Gadget Store"
+
+msgid "杂货店"
+msgstr "Convenience Store"
+
+msgid "桶之贤者"
+msgstr "Sage in a Barrel"
+
+msgid "404入口"
+msgstr "404 Entrance"
+
+msgid "噪点水吧"
+msgstr "Decibel Bar"
+
+msgid "六分街站"
+msgstr "Sixth Street Station"
+
+msgid "阿朔"
+msgstr "A-Shuo"
+
+msgid "回声室"
+msgstr "Echo Chamber"
+
+msgid "每日可刮取一次"
+msgstr "Scratch once per day"
+
+msgid "丽都周纪"
+msgstr "Ridu Weekly"
