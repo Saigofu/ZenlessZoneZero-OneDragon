@@ -426,7 +426,7 @@ msgid "体力计划外的数量"
 msgstr "Amount Outside Energy Plan"
 
 msgid "自动战斗"
-msgstr "Auto Battle"
+msgstr "Auto battle"
 
 msgid "结束后运行体力计划"
 msgstr "Run Energy Plan After Completion"
@@ -1160,7 +1160,7 @@ msgid "插件"
 msgstr "Plugins"
 
 msgid "插件管理"
-msgstr "Plugin manager"
+msgstr "Installed plugins"
 
 msgid "搜索已安装插件"
 msgstr "Search installed plugins"
@@ -1259,7 +1259,7 @@ msgid "成功导入 {count} 个插件"
 msgstr "Imported {count} plugins"
 
 msgid "未知"
-msgstr "Unknown"
+msgstr "unknown"
 
 msgid "以下插件已存在，是否覆盖安装？"
 msgstr "These plugins already exist. Overwrite them?"
@@ -1631,7 +1631,7 @@ msgid "回滚失败"
 msgstr "Rollback failed"
 
 msgid "资源管理"
-msgstr "Resource management"
+msgstr "Resources"
 
 msgid "应用"
 msgstr "Apps"
@@ -2134,12 +2134,12 @@ msgid "游戏攻略"
 msgstr "Game guides"
 
 msgid "画中画"
-msgstr "Picture in picture"
+msgstr "PiP"
 
 msgid "画中画已关闭，点击开启后游戏切到后台自动显示画中画"
 msgstr ""
-"Picture in picture is off. Click to enable; it appears when the game goes to"
-" the background"
+"Picture in picture is off. Turn it on to show it when the game goes to the "
+"background"
 
 msgid "画中画已开启，游戏切到后台会自动显示，点击画中画切回游戏"
 msgstr ""
@@ -2281,7 +2281,7 @@ msgid "使用中"
 msgstr "In use"
 
 msgid "点此查看指南"
-msgstr "Click here for the guide"
+msgstr "View guide"
 
 msgid "使用说明"
 msgstr "Instructions"
@@ -2904,7 +2904,7 @@ msgid "按键后，进入/退出自动战斗"
 msgstr "Press the key to start or stop auto battle"
 
 msgid "游戏助手"
-msgstr "Game assistant"
+msgstr "Assistant"
 
 msgid "已完成刷取业绩 如错误可重置"
 msgstr "Completed business score runs (reset if wrong)"
@@ -3178,7 +3178,7 @@ msgid "恢复电量"
 msgstr "Restore battery"
 
 msgid "电量不足时尝试按所选方式有效补足缺口"
-msgstr "When battery is low, try to cover the gap with the chosen method"
+msgstr "When battery is low, try to top up using the selected method"
 
 msgid "多倍活动"
 msgstr "Multiplier events"
@@ -4895,3 +4895,495 @@ msgstr "Launcher version"
 
 msgid "绝区零 一条龙"
 msgstr "ZZZ OneDragon"
+
+msgid "简体中文"
+msgstr "Simplified Chinese"
+
+msgid "左摇杆-上"
+msgstr "Left stick up"
+
+msgid "左摇杆-下"
+msgstr "Left stick down"
+
+msgid "左摇杆-左"
+msgstr "Left stick left"
+
+msgid "左摇杆-右"
+msgstr "Left stick right"
+
+msgid "左摇杆-按下"
+msgstr "Left stick press"
+
+msgid "右摇杆-按下"
+msgstr "Right stick press"
+
+msgid "十字键-上"
+msgstr "D-pad up"
+
+msgid "十字键-下"
+msgstr "D-pad down"
+
+msgid "十字键-左"
+msgstr "D-pad left"
+
+msgid "十字键-右"
+msgstr "D-pad right"
+
+msgid "触控板"
+msgstr "Touchpad"
+
+msgid "右摇杆-上"
+msgstr "Right stick up"
+
+msgid "右摇杆-下"
+msgstr "Right stick down"
+
+msgid "右摇杆-左"
+msgstr "Right stick left"
+
+msgid "右摇杆-右"
+msgstr "Right stick right"
+
+msgid "不启用"
+msgstr "Disabled"
+
+msgid "矩形"
+msgstr "Rectangle"
+
+msgid "圆形"
+msgstr "Circle"
+
+msgid "四边形"
+msgstr "Quadrilateral"
+
+msgid "多边形"
+msgstr "Polygon"
+
+msgid "多个矩形"
+msgstr "Multiple rectangles"
+
+msgid "GitHub 代理"
+msgstr "GitHub proxy"
+
+msgid "默认数量"
+msgstr "Default amount"
+
+msgid "1张卡片"
+msgstr "1 card"
+
+msgid "2张卡片"
+msgstr "2 cards"
+
+msgid "3张卡片"
+msgstr "3 cards"
+
+msgid "4张卡片"
+msgstr "4 cards"
+
+msgid "5张卡片"
+msgstr "5 cards"
+
+msgid "不使用"
+msgstr "Don't use"
+
+msgid "使用储蓄电量"
+msgstr "Use Backup Battery Charge"
+
+msgid "使用以太电池"
+msgstr "Use Ether Batteries"
+
+msgid "同时使用储蓄电量和以太电池"
+msgstr "Use Backup Battery Charge and Ether Batteries"
+
+msgid "第一个"
+msgstr "First"
+
+msgid "最后一个"
+msgstr "Last"
+
+msgid "自动点击"
+msgstr "Auto click"
+
+msgid "等待剧情自动播放"
+msgstr "Wait for the story to auto-play"
+
+msgid "跳过剧情"
+msgstr "Skip story"
+
+msgid "A及以下"
+msgstr "A and below"
+
+msgid "S及以下"
+msgstr "S and below"
+
+msgid "入口"
+msgstr "Entrance"
+
+msgid "战斗-鸣徽"
+msgstr "Combat - Resonia"
+
+msgid "战斗-武备"
+msgstr "Combat - Gear"
+
+msgid "战斗-硬币"
+msgstr "Combat - Dennies"
+
+msgid "挑战-无伤"
+msgstr "Challenge - No damage"
+
+msgid "挑战-限时"
+msgstr "Challenge - Time limit"
+
+msgid "挑战-收割"
+msgstr "Challenge - Harvest"
+
+msgid "偶遇事件"
+msgstr "Encounter"
+
+msgid "代价之间"
+msgstr "Price of Bargain"
+
+msgid "休憩调息"
+msgstr "Rest and recover"
+
+msgid "邦布商店"
+msgstr "Bangboo Store"
+
+msgid "挚交会谈"
+msgstr "Heart-to-heart"
+
+msgid "战斗-道中危机"
+msgstr "Combat - Mid-route threat"
+
+msgid "战斗-终结之役"
+msgstr "Combat - Final battle"
+
+msgid "迷雾区域"
+msgstr "Mist area"
+
+msgid "第二个"
+msgstr "Second"
+
+msgid "第三个"
+msgstr "Third"
+
+msgid "刷新0次"
+msgstr "Refresh 0 times"
+
+msgid "刷新1次(50硬币)"
+msgstr "Refresh once (50 coins)"
+
+msgid "刷新2次(100硬币)"
+msgstr "Refresh twice (100 coins)"
+
+msgid "刷新3次(200硬币)"
+msgstr "Refresh 3 times (200 coins)"
+
+msgid "刷新4次(300硬币)"
+msgstr "Refresh 4 times (300 coins)"
+
+msgid "一直刷新"
+msgstr "Always refresh"
+
+msgid "完成悬赏委托"
+msgstr "Finish bounty commissions"
+
+msgid "刷满业绩点"
+msgstr "Fill performance points"
+
+msgid "刷满周期奖励"
+msgstr "Fill periodic rewards"
+
+msgid "完成周计划次数"
+msgstr "Finish weekly plan runs"
+
+msgid "不进行"
+msgstr "Don't run"
+
+msgid "通关"
+msgstr "Clear"
+
+msgid "2层业绩后退出"
+msgstr "Exit after 2 performance layers"
+
+msgid "3层业绩后退出"
+msgstr "Exit after 3 performance layers"
+
+msgid "等级Lv.65"
+msgstr "Level 65"
+
+msgid "等级Lv.60"
+msgstr "Level 60"
+
+msgid "等级Lv.50"
+msgstr "Level 50"
+
+msgid "等级Lv.40"
+msgstr "Level 40"
+
+msgid "等级Lv.30"
+msgstr "Level 30"
+
+msgid "第一个BUFF"
+msgstr "First buff"
+
+msgid "第二个BUFF"
+msgstr "Second buff"
+
+msgid "第三个BUFF"
+msgstr "Third buff"
+
+msgid "周一"
+msgstr "Monday"
+
+msgid "周二"
+msgstr "Tuesday"
+
+msgid "周三"
+msgstr "Wednesday"
+
+msgid "周四"
+msgstr "Thursday"
+
+msgid "周五"
+msgstr "Friday"
+
+msgid "周六"
+msgstr "Saturday"
+
+msgid "周日"
+msgstr "Sunday"
+
+msgid "菜单"
+msgstr "Menu"
+
+msgid "地图"
+msgstr "Map"
+
+msgid "默认"
+msgstr "Default"
+
+msgid "速通"
+msgstr "Speed run"
+
+msgid "安比"
+msgstr "Anby"
+
+msgid "安东"
+msgstr "Anton"
+
+msgid "本"
+msgstr "Ben"
+
+msgid "比利"
+msgstr "Billy"
+
+msgid "可琳"
+msgstr "Corin"
+
+msgid "格莉丝"
+msgstr "Grace"
+
+msgid "珂蕾妲"
+msgstr "Koleda"
+
+msgid "露西"
+msgstr "Lucy"
+
+msgid "莱卡恩"
+msgstr "Lycaon"
+
+msgid "猫又"
+msgstr "Nekomata"
+
+msgid "派派"
+msgstr "Piper"
+
+msgid "丽娜"
+msgstr "Rina"
+
+msgid "11号"
+msgstr "Soldier 11"
+
+msgid "苍角"
+msgstr "Soukaku"
+
+msgid "朱鸢"
+msgstr "Zhu Yuan"
+
+msgid "青衣"
+msgstr "Qingyi"
+
+msgid "简"
+msgstr "Jane Doe"
+
+msgid "赛斯"
+msgstr "Seth"
+
+msgid "凯撒"
+msgstr "Caesar"
+
+msgid "柏妮思"
+msgstr "Burnice"
+
+msgid "柳"
+msgstr "Yanagi"
+
+msgid "莱特"
+msgstr "Lighter"
+
+msgid "悠真"
+msgstr "Harumasa"
+
+msgid "雅"
+msgstr "Miyabi"
+
+msgid "伊芙琳"
+msgstr "Evelyn"
+
+msgid "零号安比"
+msgstr "Soldier 0 - Anby"
+
+msgid "波可娜"
+msgstr "Pulchra"
+
+msgid "扳机"
+msgstr "Trigger"
+
+msgid "薇薇安"
+msgstr "Vivian"
+
+msgid "雨果"
+msgstr "Hugo"
+
+msgid "潘引壶"
+msgstr "Pan Yinhu"
+
+msgid "橘福福"
+msgstr "Ju Fufu"
+
+msgid "浮波柚叶"
+msgstr "Yuzuha"
+
+msgid "爱丽丝"
+msgstr "Alice"
+
+msgid "席德"
+msgstr "Seed"
+
+msgid "奥菲丝"
+msgstr "Orphie"
+
+msgid "卢西娅"
+msgstr "Lucia"
+
+msgid "真斗"
+msgstr "Manato"
+
+msgid "伊德海莉"
+msgstr "Yidhari"
+
+msgid "琉音"
+msgstr "Dialyn"
+
+msgid "般岳"
+msgstr "Banyue"
+
+msgid "照"
+msgstr "Zhao"
+
+msgid "爱芮"
+msgstr "Aria"
+
+msgid "南宫羽"
+msgstr "Nangong Yu"
+
+msgid "希希芙"
+msgstr "Cissia"
+
+msgid "普罗米娅"
+msgstr "Promeia"
+
+msgid "维琳娜"
+msgstr "Velina"
+
+msgid "佩洛伊斯"
+msgstr "Pyrois"
+
+msgid "星辉比利"
+msgstr "Starlight Billy"
+
+msgid "诺姆"
+msgstr "Norma"
+
+msgid "希格莉德"
+msgstr "Sigrid"
+
+msgid "克拉蕾"
+msgstr "Claret"
+
+msgid "洛克茜"
+msgstr "Roxy"
+
+msgid "菲欧妮"
+msgstr "Phoenix"
+
+msgid "赛维里安"
+msgstr "Severian"
+
+msgid "挽昼"
+msgstr "Sunbringer"
+
+msgid "知更鸟"
+msgstr "Robin"
+
+msgid "卡芙卡"
+msgstr "Kafka"
+
+msgid "专属配队-艾莲"
+msgstr "Dedicated team - Ellen"
+
+msgid "专属配队-莱卡恩"
+msgstr "Dedicated team - Lycaon"
+
+msgid "专属配队-莱特"
+msgstr "Dedicated team - Lighter"
+
+msgid "击破站场-强攻速切"
+msgstr "Stun on field - Attack quick swap"
+
+msgid "异常站场-强攻速切"
+msgstr "Anomaly on field - Attack quick swap"
+
+msgid "强攻站场-击破支援速切"
+msgstr "Attack on field - Stun/Support quick swap"
+
+msgid "自动守护"
+msgstr "Auto guard"
+
+msgid "切换角色-下一个"
+msgstr "Switch agent - Next"
+
+msgid "切换角色-强攻"
+msgstr "Switch agent - Attack"
+
+msgid "智能格挡"
+msgstr "Smart parry"
+
+msgid "本-格挡"
+msgstr "Ben - Block"
+
+msgid "闪A切下一个"
+msgstr "Dodge attack, switch to next"
+
+msgid "闪A切强攻"
+msgstr "Dodge attack, switch to Attack"
+
+msgid "触发器"
+msgstr "Trigger"
+
+msgid "条件集"
+msgstr "Conditions"
+
+msgid "持续时间"
+msgstr "Duration"
