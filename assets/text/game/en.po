@@ -204,3 +204,12 @@ msgstr "Fruit Foam Latte (Mild)"
 
 msgid "跳过"
 msgstr "Skip"
+
+msgid "胡椒拿提"
+msgstr "Pepper Latte"
+
+msgid "胡椒拿提（淡）"
+msgstr "Pepper Latte (Mild)"
+
+msgid "新艾利都特调"
+msgstr "New Eridu Special"
