@@ -14,7 +14,7 @@ from one_dragon.base.operation.operation_node import operation_node
 from one_dragon.base.operation.operation_notify import NotifyTiming, node_notify
 from one_dragon.base.operation.operation_round_result import OperationRoundResult
 from one_dragon.utils import cv2_utils, str_utils
-from one_dragon.utils.i18_utils import gt
+from one_dragon.utils.i18_utils import gt, is_english_game
 from zzz_od.application.charge_plan import charge_plan_const
 from zzz_od.application.coffee import coffee_app_const
 from zzz_od.application.coffee.coffee_config import (
@@ -29,6 +29,50 @@ from zzz_od.operation.transport import Transport
 from zzz_od.operation.turning.turn_compensation import AngleTurnCompensator
 from zzz_od.operation.turning.turn_to_angle import turn_to_angle
 from zzz_od.operation.wait_normal_world import WaitNormalWorld
+
+
+def merge_two_line_names(ocr_result_map: dict[str, MatchResultList]) -> list[tuple[str, Point]]:
+    """把上下两行的名称拼成一个，返回 (名称, 首行中心点)；已拼接的行不再单独返回"""
+    boxes: list[tuple[str, Point, int]] = []
+    for text, mrl in ocr_result_map.items():
+        words = text.split()
+        half = len(words) // 2
+        for mr in mrl:
+            # 相邻两个同名咖啡会被识别成一个框，按左右两半拆开
+            if half > 0 and words[:half] == words[half:]:
+                name = ' '.join(words[:half])
+                offset = Point(mr.w // 4, 0)
+                boxes.extend([(name, mr.center - offset, mr.h), (name, mr.center + offset, mr.h)])
+            else:
+                boxes.append((text, mr.center, mr.h))
+    boxes.sort(key=lambda item: item[1].y)
+
+    used: set[int] = set()
+    names: list[tuple[str, Point]] = []
+    for i, (text, center, height) in enumerate(boxes):
+        if i in used:
+            continue
+        for j in range(i + 1, len(boxes)):
+            below_text, below_center, below_height = boxes[j]
+            gap = below_center.y - center.y
+            if j not in used and 0 < gap <= min(height, below_height) * 1.5 and abs(below_center.x - center.x) <= 60:
+                used.add(j)
+                text = f'{text} {below_text}'
+                break
+        names.append((text, center))
+    return names
+
+
+def find_english_name(target: str, names: list[tuple[str, Point]]) -> Point | None:
+    """忽略大小写和空格后近似全等匹配，避免把 (Mild)/(Strong) 当成原味"""
+    normalized = target.replace(' ', '').lower()
+    best: Point | None = None
+    best_ratio = 0.9
+    for text, center in names:
+        ratio = difflib.SequenceMatcher(None, normalized, text.replace(' ', '').lower()).ratio()
+        if ratio >= best_ratio:
+            best, best_ratio = center, ratio
+    return best
 
 
 class CoffeeApp(ZApplication):
@@ -168,6 +212,19 @@ class CoffeeApp(ZApplication):
         to_ocr = cv2.bitwise_and(part, part, mask=cv2_utils.dilate(mask, 5))
 
         ocr_result_map = self.ctx.ocr.run_ocr(to_ocr)
+        if is_english_game():
+            # 英文名称常分两行且各种口味只差后缀，需要拼接后做近似全等匹配
+            names = merge_two_line_names(ocr_result_map)
+            for coffee_name in to_choose_list:
+                center = find_english_name(gt(coffee_name, 'game'), names)
+                if center is None:
+                    continue
+                self.chosen_coffee = self.ctx.compendium_service.name_2_coffee[coffee_name]
+                time.sleep(0.5)  # 暂停半秒以防点不到咖啡
+                self.ctx.controller.click(center + area.left_top + Point(0, -50))
+                return self.round_success(self.chosen_coffee.coffee_name, wait=0.5)
+            return self.round_retry(status='没找到目标咖啡', wait=1)
+
         ocr_result_list: list[str] = []
         mrl_list: list[MatchResultList] = []
         for ocr_result, mrl in ocr_result_map.items():

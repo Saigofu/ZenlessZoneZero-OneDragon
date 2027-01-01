@@ -171,3 +171,33 @@ msgstr "Scratch once per day"
 
 msgid "丽都周纪"
 msgstr "Ridu Weekly"
+
+msgid "奖励预览"
+msgstr "Reward Preview"
+
+msgid "参汤黑咖"
+msgstr "Ginseng Americano"
+
+msgid "薄荷黑咖"
+msgstr "Mint Espresso"
+
+msgid "红茶拿提"
+msgstr "Black Tea Latte"
+
+msgid "红茶拿提（淡）"
+msgstr "Black Tea Latte (Mild)"
+
+msgid "麦草拿提"
+msgstr "Barley Latte"
+
+msgid "麦草拿提（淡）"
+msgstr "Barley Latte (Mild)"
+
+msgid "麦草拿提（浓）"
+msgstr "Barley Latte (Strong)"
+
+msgid "果泡拿提"
+msgstr "Fruit Foam Latte"
+
+msgid "果泡拿提（淡）"
+msgstr "Fruit Foam Latte (Mild)"
