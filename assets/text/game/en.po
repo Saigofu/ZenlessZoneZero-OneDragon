@@ -327,3 +327,6 @@ msgstr "Exit Combat"
 
 msgid "重新开始"
 msgstr "Restart"
+
+msgid "战斗-道中危机"
+msgstr "Combat - Crisis on the Road"
