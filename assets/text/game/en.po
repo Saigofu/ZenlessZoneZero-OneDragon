@@ -321,3 +321,9 @@ msgstr "Auxiliary"
 
 msgid "神出鬼没的研究员"
 msgstr "Elusive Researcher"
+
+msgid "退出战斗"
+msgstr "Exit Combat"
+
+msgid "重新开始"
+msgstr "Restart"

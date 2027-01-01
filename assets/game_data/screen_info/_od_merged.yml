@@ -474,10 +474,10 @@
   - area_name: 按钮-退出战斗-确认
     area_type: text
     pc_rect:
-    - 1038
-    - 600
-    - 1224
-    - 654
+    - 1000
+    - 595
+    - 1260
+    - 690
     text: 确认
     lcs_percent: 0.5
   - area_name: 按钮-重新开始
