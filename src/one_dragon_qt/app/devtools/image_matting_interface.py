@@ -74,7 +74,7 @@ class ImageMattingInterface(VerticalScrollInterface):
         control_layout.setSpacing(12)
 
         # 图像加载
-        self.load_btn = PushButton(text='加载图片')
+        self.load_btn = PushButton(text=gt('加载图片'))
         self.load_btn.clicked.connect(self._load_image)
         
         load_card = MultiPushSettingCard(
@@ -123,7 +123,7 @@ class ImageMattingInterface(VerticalScrollInterface):
         control_layout.addWidget(color_upper_card)
 
         # 应用颜色过滤按钮
-        self.filter_btn = PushButton(text='应用颜色过滤')
+        self.filter_btn = PushButton(text=gt('应用颜色过滤'))
         self.filter_btn.clicked.connect(self._apply_color_filter)
         self.filter_btn.setEnabled(False)
 
@@ -143,21 +143,21 @@ class ImageMattingInterface(VerticalScrollInterface):
             title='处理选项',
             content='自动裁剪到有效区域',
             btn_list=[
-                BodyLabel('自动裁剪:'), self.auto_crop_switch
+                BodyLabel(gt('自动裁剪:')), self.auto_crop_switch
             ]
         )
         control_layout.addWidget(option_card)
 
         # 保存操作
-        self.save_result_btn = PushButton(text='保存扣图结果')
+        self.save_result_btn = PushButton(text=gt('保存扣图结果'))
         self.save_result_btn.clicked.connect(self._save_result)
         self.save_result_btn.setEnabled(False)
 
-        self.save_mask_btn = PushButton(text='保存掩码图')
+        self.save_mask_btn = PushButton(text=gt('保存掩码图'))
         self.save_mask_btn.clicked.connect(self._save_mask)
         self.save_mask_btn.setEnabled(False)
 
-        self.clear_btn = PushButton(text='清空图像')
+        self.clear_btn = PushButton(text=gt('清空图像'))
         self.clear_btn.clicked.connect(self._clear_images)
 
         save_card = MultiPushSettingCard(

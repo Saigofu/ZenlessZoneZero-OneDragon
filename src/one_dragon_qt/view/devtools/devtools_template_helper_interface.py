@@ -177,7 +177,7 @@ class DevtoolsTemplateHelperInterface(VerticalScrollInterface, HistoryMixin):
         self.template_shape_opt.currentIndexChanged.connect(self._on_template_shape_changed)
 
         self.shape_help_btn = ToolButton(FluentIcon.HELP)
-        self.shape_help_btn.setToolTip('点击查看形状使用说明')
+        self.shape_help_btn.setToolTip(gt('点击查看形状使用说明'))
         self.shape_help_btn.clicked.connect(self._show_template_shape_help)
 
         self.template_shape_help_opt = MultiPushSettingCard(

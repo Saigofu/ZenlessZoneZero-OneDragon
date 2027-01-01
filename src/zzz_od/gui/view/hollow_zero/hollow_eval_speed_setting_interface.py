@@ -24,6 +24,7 @@ from zzz_od.application.battle_assistant.auto_battle_config import (
 )
 from zzz_od.application.hollow_zero.hollow_eval_speed import hollow_eval_speed_const
 from zzz_od.game_data.agent import AgentEnum, AgentTypeEnum
+from one_dragon.utils.i18_utils import gt
 
 if TYPE_CHECKING:
     from zzz_od.context.zzz_context import ZContext
@@ -45,7 +46,7 @@ class HollowEvalSpeedSettingInterface(VerticalScrollInterface, GroupIdMixin):
     def get_content_widget(self) -> QWidget:
         widget = Column()
 
-        self.tip_label = BodyLabel(text='注意：用这个方法刷业绩会使周期丁尼的总量减少')
+        self.tip_label = BodyLabel(text=gt('注意：用这个方法刷业绩会使周期丁尼的总量减少'))
         self.tip_label.setTextColor(FluentThemeColor.RED.value)
         widget.add_widget(self.tip_label)
 

@@ -5,6 +5,7 @@ from PySide6.QtWidgets import (QDialog, QVBoxLayout, QHBoxLayout, QTableWidget,
 from qfluentwidgets import FluentIcon
 
 from zzz_od.application.world_patrol.world_patrol_route import WorldPatrolOperation, WorldPatrolOpType
+from one_dragon.utils.i18_utils import gt
 
 
 class RouteOperationEditorDialog(QDialog):
@@ -17,7 +18,7 @@ class RouteOperationEditorDialog(QDialog):
         self.original_op_list = op_list
         self.current_op_list = []
         
-        self.setWindowTitle('编辑路线操作')
+        self.setWindowTitle(gt('编辑路线操作'))
         self.setModal(True)  # 模态对话框
         self.resize(800, 600)
         

@@ -397,8 +397,8 @@ class SettingGameInterface(VerticalScrollInterface):
         """弹调色盘选主题色，确认后写回配置并刷新 Overlay。"""
         config = OverlayConfig()
         dialog = ColorDialog(QColor(config.hud_theme_color), '请选择 Overlay 主题色', self)
-        dialog.yesButton.setText('确定')
-        dialog.cancelButton.setText('取消')
+        dialog.yesButton.setText(gt('确定'))
+        dialog.cancelButton.setText(gt('取消'))
         if dialog.exec():
             config.hud_theme_color = dialog.color.name()
             self.overlay_theme_color_card.button.setText(config.hud_theme_color)

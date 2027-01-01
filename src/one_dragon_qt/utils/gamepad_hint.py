@@ -21,6 +21,7 @@ from one_dragon_qt.services.download_queue_service import (
     ResourceDownloadSpec,
     ResourceDownloadTaskState,
 )
+from one_dragon.utils.i18_utils import gt
 
 
 def _open_installer(save_path: str) -> bool:
@@ -124,12 +125,12 @@ def check_background_mode_available(parent: QWidget) -> bool:
             position=InfoBarPosition.TOP_RIGHT,
             parent=parent,
         )
-        btn = PushButton('下载并安装')
+        btn = PushButton(gt('下载并安装'))
 
         def _on_click() -> None:
             result = enqueue_vigembus_installer(parent)
             if result == 'queued':
-                btn.setText('已加入队列')
+                btn.setText(gt('已加入队列'))
                 btn.setEnabled(False)
                 _update_infobar_content(bar, '已加入下载队列，下载完成后会自动打开安装程序')
             elif result == 'opened':

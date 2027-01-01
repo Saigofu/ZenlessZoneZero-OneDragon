@@ -24,6 +24,7 @@ from qfluentwidgets.components.widgets.frameless_window import FramelessWindow
 from qfluentwidgets.window.stacked_widget import StackedWidget
 
 from one_dragon_qt.utils.layout_utils import apply_shadow
+from one_dragon.utils.i18_utils import gt
 
 
 # 伪装父类 (替换 FluentWindowBase 初始化)
@@ -162,7 +163,7 @@ class PhosTitleBar(SplitTitleBar):
         self.downloadQueueButton.setObjectName("downloadQueueButton")
         self.downloadQueueButton.setIcon(FluentIcon.DOWNLOAD.icon())
         self.downloadQueueButton.setIconSize(QSize(12, 12))
-        self.downloadQueueButton.setToolTip("下载队列")
+        self.downloadQueueButton.setToolTip(gt("下载队列"))
         self.downloadQueueButton.clicked.connect(self.download_queue_requested.emit)
         btn_layout.addWidget(
             self.downloadQueueButton,
@@ -252,7 +253,7 @@ class PhosTitleBar(SplitTitleBar):
         elif failed > 0:
             self.downloadQueueButton.setText(f"下载 {failed}")
         else:
-            self.downloadQueueButton.setText("下载")
+            self.downloadQueueButton.setText(gt("下载"))
         self.downloadQueueButton.setProperty("hasError", failed > 0)
         self.downloadQueueButton.setStyleSheet('color: #d13438;' if failed > 0 else '')
 
@@ -331,7 +332,7 @@ class PhosTitleBar(SplitTitleBar):
         clipboard = QApplication.clipboard()
         clipboard.setText(text)
         InfoBar.success(
-            title="已复制版本号",
+            title=gt("已复制版本号"),
             content="",
             orient=Qt.Orientation.Horizontal,
             isClosable=True,

@@ -10,6 +10,7 @@ from one_dragon.utils.log_utils import log
 from one_dragon_qt.widgets.image_viewer_widget import ImageViewerWidget
 from one_dragon_qt.widgets.setting_card.multi_push_setting_card import MultiPushSettingCard
 from one_dragon_qt.widgets.vertical_scroll_interface import VerticalScrollInterface
+from one_dragon.utils.i18_utils import gt
 
 
 class ImageStitchingInterface(VerticalScrollInterface):
@@ -75,10 +76,10 @@ class ImageStitchingInterface(VerticalScrollInterface):
         control_layout.setSpacing(12)
 
         # 图像加载
-        self.load_base_btn = PushButton(text='加载底图')
+        self.load_base_btn = PushButton(text=gt('加载底图'))
         self.load_base_btn.clicked.connect(self.on_load_base_clicked)
         
-        self.load_second_btn = PushButton(text='加载第二张图')
+        self.load_second_btn = PushButton(text=gt('加载第二张图'))
         self.load_second_btn.clicked.connect(self.on_load_second_clicked)
         
         load_card = MultiPushSettingCard(
@@ -119,14 +120,14 @@ class ImageStitchingInterface(VerticalScrollInterface):
             title='重叠比例',
             content='宽度和高度的重叠区域大小',
             btn_list=[
-                BodyLabel('宽度:'), self.overlap_width_input,
-                BodyLabel('高度:'), self.overlap_height_input
+                BodyLabel(gt('宽度:')), self.overlap_width_input,
+                BodyLabel(gt('高度:')), self.overlap_height_input
             ]
         )
         control_layout.addWidget(overlap_card)
 
         # 自动匹配
-        self.auto_match_btn = PushButton(text='自动匹配')
+        self.auto_match_btn = PushButton(text=gt('自动匹配'))
         self.auto_match_btn.clicked.connect(self.on_auto_match_clicked)
         
         match_card = MultiPushSettingCard(
@@ -145,10 +146,10 @@ class ImageStitchingInterface(VerticalScrollInterface):
         self.offset_y_input.setRange(-999, 999)
         self.offset_y_input.setValue(0)
 
-        self.apply_x_offset_btn = PushButton(text='X偏移')
+        self.apply_x_offset_btn = PushButton(text=gt('X偏移'))
         self.apply_x_offset_btn.clicked.connect(self.on_apply_x_offset_clicked)
 
-        self.apply_y_offset_btn = PushButton(text='Y偏移')
+        self.apply_y_offset_btn = PushButton(text=gt('Y偏移'))
         self.apply_y_offset_btn.clicked.connect(self.on_apply_y_offset_clicked)
 
         offset_card = MultiPushSettingCard(
@@ -163,13 +164,13 @@ class ImageStitchingInterface(VerticalScrollInterface):
         control_layout.addWidget(offset_card)
 
         # 合并操作
-        self.merge_btn = PushButton(text='合并图像')
+        self.merge_btn = PushButton(text=gt('合并图像'))
         self.merge_btn.clicked.connect(self.on_merge_clicked)
 
-        self.save_btn = PushButton(text='保存结果')
+        self.save_btn = PushButton(text=gt('保存结果'))
         self.save_btn.clicked.connect(self.on_save_clicked)
 
-        self.clear_btn = PushButton(text='清空图像')
+        self.clear_btn = PushButton(text=gt('清空图像'))
         self.clear_btn.clicked.connect(self.on_clear_clicked)
 
         merge_card = MultiPushSettingCard(

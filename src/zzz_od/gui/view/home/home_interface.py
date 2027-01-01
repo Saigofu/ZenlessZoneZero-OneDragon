@@ -37,6 +37,7 @@ from zzz_od.gui.dialog.pre_flight_check_dialog import (
     PreFlightCheckDialog,
     check_pre_flight,
 )
+from one_dragon.utils.i18_utils import gt
 
 
 class ButtonGroup(QWidget):
@@ -563,7 +564,7 @@ class HomeInterface(BaseInterface):
         self._ready = len(issues) == 0
         self._apply_button_icon()
         if self._ready:
-            self.start_button.setText('启动一条龙')
+            self.start_button.setText(gt('启动一条龙'))
         else:
             self.start_button.setText(f'{len(issues)} 项待配置 ')
 
