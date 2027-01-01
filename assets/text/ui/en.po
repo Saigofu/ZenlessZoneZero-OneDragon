@@ -3696,3 +3696,72 @@ msgstr "Switch support"
 
 msgid "编队"
 msgstr "Team"
+
+msgid "鼠标灵敏度检测"
+msgstr "Mouse sensitivity check"
+
+msgid "真·拿命验收[即将移除请转插件]"
+msgstr "Life-and-death acceptance [to be removed, use the plugin]"
+
+msgid "预备编队角色识别"
+msgstr "Preset team agent detection"
+
+msgid "丽都城募"
+msgstr "New Eridu City Fund"
+
+msgid "丽都周纪 (领奖励)"
+msgstr "Ridu Weekly (claim rewards)"
+
+msgid "迷失之地"
+msgstr "Lost Void"
+
+msgid "枯萎之都"
+msgstr "Withered Domain"
+
+msgid "零号业绩速刷"
+msgstr "Hollow Zero quick score"
+
+msgid "刮刮卡"
+msgstr "Scratch card"
+
+msgid "咖啡店"
+msgstr "Coffee shop"
+
+msgid "通知"
+msgstr "Notifications"
+
+msgid "驱动盘拆解"
+msgstr "Drive Disc dismantling"
+
+msgid "邮件"
+msgstr "Mail"
+
+msgid "每日抽签"
+msgstr "Daily draw"
+
+msgid "卦象集录"
+msgstr "Trigram collection"
+
+msgid "吼吼饼铺"
+msgstr "HouHou Bakery"
+
+msgid "锄大地"
+msgstr "World patrol"
+
+msgid "体力刷本"
+msgstr "Charge plan farming"
+
+msgid "活跃度奖励"
+msgstr "Engagement rewards"
+
+msgid "情报板"
+msgstr "Intel board"
+
+msgid "录像店营业"
+msgstr "Video store business"
+
+msgid "闪避截图"
+msgstr "Dodge screenshot"
+
+msgid "指令调试"
+msgstr "Command debugging"
