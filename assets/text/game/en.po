@@ -318,3 +318,6 @@ msgstr "Primary"
 
 msgid "协战"
 msgstr "Auxiliary"
+
+msgid "神出鬼没的研究员"
+msgstr "Elusive Researcher"
