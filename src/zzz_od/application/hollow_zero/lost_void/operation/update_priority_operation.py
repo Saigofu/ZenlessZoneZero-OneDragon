@@ -3,6 +3,7 @@ import re
 from one_dragon.base.operation.operation_edge import node_from
 from one_dragon.base.operation.operation_node import operation_node
 from one_dragon.base.operation.operation_round_result import OperationRoundResult
+from one_dragon.utils import str_utils
 from one_dragon.utils.log_utils import log
 from zzz_od.context.zzz_context import ZContext
 from zzz_od.operation.zzz_operation import ZOperation
@@ -84,7 +85,8 @@ class UpdatePriorityOperation(ZOperation):
         # 2. 找到所有“等级X”的文本块
         level_blocks = []
         for block in sorted_text_blocks:
-            if "等级1" in block.text or "等级2" in block.text:
+            # 英文游戏的等级写作「Lv. 1」
+            if "等级1" in block.text or "等级2" in block.text or re.search(r'Lv\.?\s*[12](?!\d)', block.text):
                 level_blocks.append(block)
 
         if not level_blocks:
@@ -111,7 +113,15 @@ class UpdatePriorityOperation(ZOperation):
                 if x_overlap == 0:
                     continue
 
+                # 英文名称分两行，离等级最近的一行不带 [分类:]，要跳过
+                if (str_utils.is_english_game()
+                        and self._extract_priority_category_from_text(potential_name_block.text) is None):
+                    continue
+
                 distance = level_block.rect.y1 - potential_name_block.rect.y2
+                # 超过两行高度的标签属于别的藏品
+                if str_utils.is_english_game() and distance > level_block.rect.height * 2.5:
+                    continue
                 if distance < min_distance:
                     min_distance = distance
                     best_candidate = potential_name_block
@@ -120,6 +130,8 @@ class UpdatePriorityOperation(ZOperation):
                 # 4. 直接按 [a:b] 中的 a 提取动态优先级分类
                 priority_category = self._extract_priority_category_from_text(best_candidate.text)
                 if priority_category is not None:
+                    if str_utils.is_english_game():
+                        priority_category = self.ctx.lost_void.to_config_category(priority_category)
                     log.info(f'发现低等级藏品: {best_candidate.text}，添加优先级: {priority_category}')
                     if priority_category not in new_priorities:
                         new_priorities.append(priority_category)
