@@ -5,7 +5,7 @@ from logging.handlers import TimedRotatingFileHandler
 from pathlib import Path
 
 from one_dragon.base.debug import fault_records
-from one_dragon.utils import os_utils
+from one_dragon.utils import log_translate, os_utils
 
 LOGGER_NAME = 'OneDragon'
 _HANDLER_OWNER_ATTR = '_one_dragon_logger_owner'
@@ -24,8 +24,21 @@ class _FaultCaptureFilter(logging.Filter):
         self.display_level: int = display_level
 
     def filter(self, record: logging.LogRecord) -> bool:
+        _translate_record(record)
         fault_records.on_log_record(record)
         return record.levelno >= self.display_level
+
+
+def _translate_record(record: logging.LogRecord) -> None:
+    """在分发到各 handler 前改写文本，界面、文件和故障归档看到同一份。"""
+    try:
+        message = record.getMessage()
+        translated = log_translate.translate(message)
+    except Exception:
+        return  # 翻译失败不影响日志本身
+    if translated != message:
+        record.msg = translated
+        record.args = ()
 
 
 def _set_fault_filter(logger: logging.Logger, display_level: int) -> None:
