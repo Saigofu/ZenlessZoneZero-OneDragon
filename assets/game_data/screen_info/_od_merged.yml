@@ -4295,10 +4295,10 @@
   - area_name: 协战代理人属性
     area_type: none
     pc_rect:
-    - 1300
-    - 400
-    - 1374
-    - 434
+    - 1290
+    - 392
+    - 1700
+    - 440
   - area_name: 确认
     area_type: text
     pc_rect:

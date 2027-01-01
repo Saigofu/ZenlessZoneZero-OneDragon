@@ -1,3 +1,4 @@
+import difflib
 import os
 import re
 import time
@@ -608,6 +609,10 @@ class LostVoidContext:
             return category
         if key in _EN_CATEGORY:
             return _EN_CATEGORY[key]
+        # OCR 对斜体英文常把个别字母认错(如 a 认成 d)
+        close = difflib.get_close_matches(key, list(_EN_CATEGORY), n=1, cutoff=0.8)
+        if close:
+            return _EN_CATEGORY[close[0]]
         for agent in AgentEnum:
             if key == agent.value.agent_id.replace('_', ''):
                 return agent.value.agent_name

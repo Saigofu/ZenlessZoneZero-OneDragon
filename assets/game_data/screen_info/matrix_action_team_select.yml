@@ -118,10 +118,10 @@ area_list:
 - area_name: 协战代理人属性
   id_mark: false
   pc_rect:
-  - 1300
-  - 400
-  - 1374
-  - 434
+  - 1290
+  - 392
+  - 1700
+  - 440
 - area_name: 确认
   pc_rect:
   - 920

@@ -312,3 +312,9 @@ msgstr "Start Challenge"
 
 msgid "代理人"
 msgstr "Agent"
+
+msgid "主战"
+msgstr "Primary"
+
+msgid "协战"
+msgstr "Auxiliary"

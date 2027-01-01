@@ -1,3 +1,4 @@
+import re
 import time
 from typing import ClassVar
 
@@ -241,6 +242,9 @@ class LostVoidApp(ZApplication):
     def matrix_select_team(self) -> OperationRoundResult:
         # 初始为较高的匹配阈值，如果超过5次匹配失败则改用0.5的阈值兜底
         lcs_percent = 0.7 if self.node_retry_times < 5 else 0.5
+        if str_utils.is_english_game() and self.node_retry_times < 5:
+            # 英文默认编队名只差末尾数字(Squad 1 / Squad 2)，需提高阈值避免选错
+            lcs_percent = 0.9
 
         main_team_area = self.ctx.screen_loader.get_area('迷失之地-矩阵行动-编队选择', '主战编队槽')
 
@@ -272,7 +276,7 @@ class LostVoidApp(ZApplication):
             if self.node_retry_times >= 5:
                 success_msg += '(随机)'
             for ocr_text in ocr_result_list:
-                if '主战' in ocr_text.data:
+                if gt('主战', 'game') in ocr_text.data:
                     return self.round_success(success_msg, wait=1)
             return self.round_retry('未找到主战', wait=0.5)
 
@@ -300,7 +304,7 @@ class LostVoidApp(ZApplication):
             self.ctx.controller.click(ocr_result_list[0].center)
             time.sleep(0.5)
         for ocr_text in ocr_result_list:
-            if '主战' in ocr_text.data:
+            if gt('主战', 'game') in ocr_text.data:
                 self.ctx.controller.click(ocr_text.center)
                 time.sleep(0.5)
 
@@ -405,7 +409,7 @@ class LostVoidApp(ZApplication):
         )
 
         for ocr_text in ocr_result_list:
-            if '协战' in ocr_text.data:
+            if gt('协战', 'game') in ocr_text.data:
                 self.ctx.lost_void.challenge_config.clear_artifact_priority_in_battle()
                 # 检查协战代理人属性, 并添加到鸣徽选择的第一优先级中
                 ocr_result_list_1 = self.ctx.ocr_service.get_ocr_result_list(
@@ -414,7 +418,13 @@ class LostVoidApp(ZApplication):
                 )
                 for ocr_text_1 in ocr_result_list_1:
                     text = ocr_text_1.data.replace('【', '[')
-                    if text[0] == '[':
+                    if str_utils.is_english_game():
+                        # 英文标签形如「[Attack: Eradication]」，左括号可能被识别成 l；其余行是武备名称
+                        match = re.match(r'^[\[(l|]?\s*([A-Za-z ]+?)\s*[:：]', text)
+                        if match is None:
+                            continue
+                        text = self.ctx.lost_void.to_config_category(match.group(1))
+                    elif text[0] == '[':
                         text = text[1:3]
                     self.ctx.lost_void.challenge_config.artifact_priority_in_battle.append(text)
                     log.info('添加协战代理人属性武备至第一优先级: [' + text + ']')
