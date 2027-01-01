@@ -3765,3 +3765,1133 @@ msgstr "Dodge screenshot"
 
 msgid "指令调试"
 msgstr "Command debugging"
+
+msgid "开发工具"
+msgstr "Developer tools"
+
+msgid "保存扣图结果"
+msgstr "Save cutout"
+
+msgid "保存掩码图"
+msgstr "Save mask"
+
+msgid "图像扣图"
+msgstr "Image cutout"
+
+msgid "图像加载"
+msgstr "Image loading"
+
+msgid "颜色空间"
+msgstr "Color space"
+
+msgid "选择颜色过滤的颜色空间"
+msgstr "Select the color space for filtering"
+
+msgid "颜色下限"
+msgstr "Lower color bound"
+
+msgid "设置颜色过滤的下限值 (R,G,B 或 H,S,V)"
+msgstr "Set the lower bound for color filtering (R,G,B or H,S,V)"
+
+msgid "颜色上限"
+msgstr "Upper color bound"
+
+msgid "设置颜色过滤的上限值 (R,G,B 或 H,S,V)"
+msgstr "Set the upper bound for color filtering (R,G,B or H,S,V)"
+
+msgid "执行颜色过滤"
+msgstr "Apply color filter"
+
+msgid "处理选项"
+msgstr "Processing options"
+
+msgid "自动裁剪到有效区域"
+msgstr "Auto-crop to content"
+
+msgid "保存操作"
+msgstr "Save actions"
+
+msgid "选择图片文件"
+msgstr "Select image file"
+
+msgid "请先加载图片并选择区域"
+msgstr "Load an image and select a region first"
+
+msgid "加载图片"
+msgstr "Load image"
+
+msgid "应用颜色过滤"
+msgstr "Apply color filter"
+
+msgid "清空图像"
+msgstr "Clear image"
+
+msgid "颜色值格式错误，请使用 \"R,G,B\" 或 \"H,S,V\" 格式"
+msgstr "Invalid color value, use \"R,G,B\" or \"H,S,V\""
+
+msgid "扣图结果已保存"
+msgstr "Cutout saved"
+
+msgid "掩码图已保存"
+msgstr "Mask saved"
+
+msgid "无法读取图像文件"
+msgstr "Cannot read the image file"
+
+msgid "自动裁剪:"
+msgstr "Auto-crop:"
+
+msgid "图像处理"
+msgstr "Image processing"
+
+msgid "选择底图"
+msgstr "Select base image"
+
+msgid "选择第二张图"
+msgstr "Select second image"
+
+msgid "左边"
+msgstr "Left"
+
+msgid "右边"
+msgstr "Right"
+
+msgid "上边"
+msgstr "Top"
+
+msgid "下边"
+msgstr "Bottom"
+
+msgid "保存图像"
+msgstr "Save image"
+
+msgid "确认清空"
+msgstr "Confirm clear"
+
+msgid "确定要清空所有图像吗？"
+msgstr "Clear all images?"
+
+msgid "图片拼接"
+msgstr "Image stitching"
+
+msgid "拼接方向"
+msgstr "Stitch direction"
+
+msgid "第二张图相对于底图的位置"
+msgstr "Position of the second image relative to the base"
+
+msgid "重叠比例"
+msgstr "Overlap ratio"
+
+msgid "宽度和高度的重叠区域大小"
+msgstr "Size of the overlap area (width and height)"
+
+msgid "图像匹配"
+msgstr "Image matching"
+
+msgid "手动调整"
+msgstr "Manual adjustment"
+
+msgid "微调第二张图的位置（累积偏移）"
+msgstr "Fine-tune the second image position (cumulative offset)"
+
+msgid "合并操作"
+msgstr "Merge actions"
+
+msgid "请先加载两张图像"
+msgstr "Load two images first"
+
+msgid "请先加载第二张图"
+msgstr "Load the second image first"
+
+msgid "没有可保存的图像"
+msgstr "No image to save"
+
+msgid "无法提取匹配区域"
+msgstr "Cannot extract the matching area"
+
+msgid "加载底图"
+msgstr "Load base image"
+
+msgid "加载第二张图"
+msgstr "Load second image"
+
+msgid "自动匹配"
+msgstr "Auto match"
+
+msgid "X偏移"
+msgstr "X offset"
+
+msgid "Y偏移"
+msgstr "Y offset"
+
+msgid "合并图像"
+msgstr "Merge images"
+
+msgid "保存结果"
+msgstr "Save result"
+
+msgid "图像保存成功"
+msgstr "Image saved"
+
+msgid "宽度:"
+msgstr "Width:"
+
+msgid "高度:"
+msgstr "Height:"
+
+msgid "☰ 拖拽调整顺序"
+msgstr "☰ Drag to reorder"
+
+msgid "高"
+msgstr "High"
+
+msgid "中"
+msgstr "Medium"
+
+msgid "低"
+msgstr "Low"
+
+msgid ""
+"此对话框用于测试 DraggableList 在 MessageBoxBase 中的表现。\n"
+"\n"
+"ℹ️ 技术说明：\n"
+"为避免在 MessageBoxBase 对话框中出现位置偏移，\n"
+"此列表在创建时设置了 enable_opacity_effect=False。\n"
+"\n"
+"✅ 主界面列表：启用透明度效果（默认），拖拽时会有淡入淡出动画\n"
+"✅ 对话框列表：禁用透明度效果，避免位置偏移问题"
+msgstr ""
+"This dialog tests DraggableList inside MessageBoxBase.\n"
+"\n"
+"ℹ️ Technical note:\n"
+"To avoid position offsets inside MessageBoxBase dialogs,\n"
+"this list is created with enable_opacity_effect=False.\n"
+"\n"
+"✅ Main window list: opacity effect enabled (default), fades while dragging\n"
+"✅ Dialog list: opacity effect disabled, avoids offsets"
+
+msgid "DraggableList - 可拖动列表演示"
+msgstr "DraggableList - draggable list demo"
+
+msgid "组件演示"
+msgstr "Component demo"
+
+msgid "🌙 切换到暗色主题"
+msgstr "🌙 Switch to dark theme"
+
+msgid "DraggableList 组件演示"
+msgstr "DraggableList component demo"
+
+msgid ""
+"下方展示了可拖动列表组件的使用方法。\n"
+"\n"
+"✨ 功能特点：\n"
+"  • 支持拖拽交换列表项位置\n"
+"  • 支持自定义列表行内容\n"
+"  • 实时显示当前顺序\n"
+"  • 提供顺序变化信号\n"
+"  • 拖拽时透明度动画效果（可配置）\n"
+"  • 🆕 支持滚动区域自动滚动\n"
+"\n"
+"⚙️ 配置选项：\n"
+"  enable_opacity_effect 参数（在创建 DraggableList 时设置）：\n"
+"  • True（默认）：启用透明度效果，拖拽时列表项会变半透明\n"
+"  • False：禁用透明度效果，避免在对话框中出现位置偏移\n"
+"\n"
+"⚠️ 使用建议：\n"
+"  • 主界面窗口：使用默认值（True），获得最佳视觉效果\n"
+"  • 对话框环境：设置为 False，避免 QGraphicsEffect 嵌套导致的偏移\n"
+"\n"
+"📝 使用方法：\n"
+"  鼠标左键按住列表项，拖动到目标位置松开即可交换位置。\n"
+"  当拖动到滚动区域边缘时，列表会自动滚动。\n"
+"  点击「打开对话框测试」按钮查看禁用透明效果的表现。"
+msgstr ""
+"How to use the draggable list component.\n"
+"\n"
+"✨ Features:\n"
+"  • Drag to swap list items\n"
+"  • Custom row content\n"
+"  • Live display of the current order\n"
+"  • Order change signal\n"
+"  • Opacity animation while dragging (configurable)\n"
+"  • 🆕 Auto scroll in scroll areas\n"
+"\n"
+"⚙️ Options:\n"
+"  enable_opacity_effect (set when creating DraggableList):\n"
+"  • True (default): items become translucent while dragged\n"
+"  • False: no opacity effect, avoids offsets in dialogs\n"
+"\n"
+"⚠️ Tips:\n"
+"  • Main window: keep the default (True)\n"
+"  • Dialogs: set False to avoid offsets from nested QGraphicsEffect\n"
+"\n"
+"📝 Usage:\n"
+"  Hold the left mouse button on an item and drag it to the target position.\n"
+"  The list scrolls automatically near the edges.\n"
+"  Click \"Open dialog test\" to see the behaviour without the opacity effect."
+
+msgid "任务列表（可拖拽调整顺序，带滚动区域）"
+msgstr "Task list (drag to reorder, with scroll area)"
+
+msgid "当前顺序: 已加载 10 个任务"
+msgstr "Current order: 10 tasks loaded"
+
+msgid "➕ 添加新任务"
+msgstr "➕ Add task"
+
+msgid "🔄 重置列表"
+msgstr "🔄 Reset list"
+
+msgid "🔍 打开对话框测试"
+msgstr "🔍 Open dialog test"
+
+msgid "🔴 高"
+msgstr "🔴 High"
+
+msgid "🟡 中"
+msgstr "🟡 Medium"
+
+msgid "🟢 低"
+msgstr "🟢 Low"
+
+msgid "DraggableList 对话框测试"
+msgstr "DraggableList dialog test"
+
+msgid "对话框任务A"
+msgstr "Dialog task A"
+
+msgid "对话框任务B"
+msgstr "Dialog task B"
+
+msgid "对话框任务C"
+msgstr "Dialog task C"
+
+msgid "完成需求分析文档"
+msgstr "Finish requirements document"
+
+msgid "设计系统架构"
+msgstr "Design system architecture"
+
+msgid "实现核心功能模块"
+msgstr "Implement core modules"
+
+msgid "编写单元测试"
+msgstr "Write unit tests"
+
+msgid "准备用户手册"
+msgstr "Prepare user manual"
+
+msgid "代码审查和重构"
+msgstr "Code review and refactoring"
+
+msgid "性能优化"
+msgstr "Performance optimization"
+
+msgid "集成测试"
+msgstr "Integration testing"
+
+msgid "部署上线"
+msgstr "Deployment"
+
+msgid "用户培训"
+msgstr "User training"
+
+msgid "顺序已更新"
+msgstr "Order updated"
+
+msgid "列表项位置已交换"
+msgstr "List items swapped"
+
+msgid "列表已重置"
+msgstr "List reset"
+
+msgid "已恢复为初始任务列表"
+msgstr "Restored the initial task list"
+
+msgid "☀️ 切换到亮色主题"
+msgstr "☀️ Switch to light theme"
+
+msgid "测试完成"
+msgstr "Test finished"
+
+msgid "对话框测试已完成"
+msgstr "Dialog test finished"
+
+msgid "短"
+msgstr "Short"
+
+msgid "短文本"
+msgstr "Short text"
+
+msgid "中等长度文本"
+msgstr "Medium length text"
+
+msgid "中等长度"
+msgstr "Medium length"
+
+msgid "这是一个非常非常长的文本标签"
+msgstr "This is a very very long text label"
+
+msgid "长文本"
+msgstr "Long text"
+
+msgid "工作"
+msgstr "Work"
+
+msgid "高效办公"
+msgstr "Productive work"
+
+msgid "游戏"
+msgstr "Games"
+
+msgid "娱乐和游戏"
+msgstr "Entertainment and games"
+
+msgid "学习"
+msgstr "Study"
+
+msgid "专注学习"
+msgstr "Focused study"
+
+msgid "休息"
+msgstr "Rest"
+
+msgid "放松休息"
+msgstr "Relax"
+
+msgid "运动健身"
+msgstr "Exercise"
+
+msgid "运动和健身"
+msgstr "Sports and fitness"
+
+msgid "阅读书籍"
+msgstr "Reading"
+
+msgid "阅读好书"
+msgstr "Read good books"
+
+msgid "社交互动"
+msgstr "Social"
+
+msgid "朋友聚会"
+msgstr "Meet friends"
+
+msgid "娱乐休闲放松"
+msgstr "Leisure and relaxation"
+
+msgid "休闲娱乐"
+msgstr "Leisure"
+
+msgid "创作设计"
+msgstr "Creative design"
+
+msgid "设计创作"
+msgstr "Design work"
+
+msgid "冥想放松"
+msgstr "Meditation"
+
+msgid "MultiSelectionComboBox - Fluent Design 风格演示"
+msgstr "MultiSelectionComboBox - Fluent Design demo"
+
+msgid "MultiSelectionComboBox 组件演示"
+msgstr "MultiSelectionComboBox component demo"
+
+msgid ""
+"下方展示了两种使用方式：\n"
+"1. 基础组件：MultiSelectionComboBox\n"
+"2. 设置卡片：MultiSelectionComboBoxSettingCard（适用于设置界面）\n"
+"\n"
+"选项文本长度不同（短/中/长），方便观察标签宽度计算和自动换行效果。\n"
+"点击下拉框选择多个选项，选中的项会以标签形式显示。\n"
+"点击标签的 ✕ 按钮可以删除该选项。"
+msgstr ""
+"Two ways of using it:\n"
+"1. Base component: MultiSelectionComboBox\n"
+"2. Setting card: MultiSelectionComboBoxSettingCard (for settings pages)\n"
+"\n"
+"Options have different lengths (short/medium/long) to show label width calculation and wrapping.\n"
+"Click the dropdown to select several options; selected items appear as tags.\n"
+"Click ✕ on a tag to remove it."
+
+msgid "1. 基础组件（固定宽度 400px）"
+msgstr "1. Base component (fixed width 400px)"
+
+msgid "选择模式..."
+msgstr "Select modes..."
+
+msgid "当前选中: 无"
+msgstr "Selected: none"
+
+msgid "2. 设置卡片 (SettingCard, min=200px, max=自动计算)"
+msgstr "2. Setting card (SettingCard, min=200px, max=automatic)"
+
+msgid "模式选择"
+msgstr "Mode selection"
+
+msgid "选择运行模式"
+msgstr "Select run modes"
+
+msgid "❌ 当前选中: 无"
+msgstr "❌ Selected: none"
+
+msgid "子类必须实现 _has_valid_context 方法"
+msgstr "Subclass must implement _has_valid_context"
+
+msgid "子类必须实现 _apply_undo 方法"
+msgstr "Subclass must implement _apply_undo"
+
+msgid "子类必须实现 _apply_redo 方法"
+msgstr "Subclass must implement _apply_redo"
+
+msgid "[ 新建流水线... ]"
+msgstr "[ New pipeline... ]"
+
+msgid "请输入流水线名称"
+msgstr "Enter a pipeline name"
+
+msgid "图像分析"
+msgstr "Image analysis"
+
+msgid "选择或新建流水线"
+msgstr "Select or create a pipeline"
+
+msgid "另存为"
+msgstr "Save as"
+
+msgid "重命名"
+msgstr "Rename"
+
+msgid "添加步骤"
+msgstr "Add step"
+
+msgid "删除步骤"
+msgstr "Delete step"
+
+msgid "复制方法"
+msgstr "Copy method"
+
+msgid "参数设置"
+msgstr "Parameters"
+
+msgid "打开图片文件"
+msgstr "Open image file"
+
+msgid "打开图片"
+msgstr "Open image"
+
+msgid "截图"
+msgstr "Screenshot"
+
+msgid "切换视图"
+msgstr "Toggle view"
+
+msgid "执行"
+msgstr "Run"
+
+msgid "色彩通道"
+msgstr "Color channel"
+
+msgid "已将方法代码复制到剪贴板"
+msgstr "Method code copied to clipboard"
+
+msgid "已选择区域"
+msgstr "Area selected"
+
+msgid "流水线保存失败"
+msgstr "Failed to save pipeline"
+
+msgid "请先打开一张图片"
+msgstr "Open an image first"
+
+msgid "请先选择一个流水线"
+msgstr "Select a pipeline first"
+
+msgid "当前图像"
+msgstr "Current image"
+
+msgid "没有可用的图像进行分析"
+msgstr "No image to analyze"
+
+msgid "另存为失败"
+msgstr "Save as failed"
+
+msgid "无可用模板"
+msgstr "No templates available"
+
+msgid "仅区域"
+msgstr "Area only"
+
+msgid "文本 OCR"
+msgstr "Text OCR"
+
+msgid "模板匹配"
+msgstr "Template matching"
+
+msgid "标识"
+msgstr "ID mark"
+
+msgid "类型"
+msgstr "Type"
+
+msgid "区域名称"
+msgstr "Area name"
+
+msgid "位置"
+msgstr "Position"
+
+msgid "前往画面"
+msgstr "Go to screen"
+
+msgid "手柄键"
+msgstr "Gamepad key"
+
+msgid "画面管理"
+msgstr "Screen management"
+
+msgid "更新合并配置文件"
+msgstr "Update merged config file"
+
+msgid "手动更改yml文件后 需要触发更新生效"
+msgstr "Needed after editing yml files manually"
+
+msgid "目标文本"
+msgstr "Target text"
+
+msgid "文本阈值"
+msgstr "Text threshold"
+
+msgid "OCR颜色范围"
+msgstr "OCR color range"
+
+msgid "模板阈值"
+msgstr "Template threshold"
+
+msgid "模板目录"
+msgstr "Template folder"
+
+msgid "模板ID"
+msgstr "Template ID"
+
+msgid "区域表格编辑"
+msgstr "Area table editor"
+
+msgid "横"
+msgstr "Horizontal"
+
+msgid "纵"
+msgstr "Vertical"
+
+msgid "鼠标点击坐标"
+msgstr "Mouse click position"
+
+msgid "图片左上角为(0, 0)"
+msgstr "Top-left of the image is (0, 0)"
+
+msgid "保存失败"
+msgstr "Save failed"
+
+msgid "请检查画面 ID、名称和写入权限"
+msgstr "Check the screen ID, name and write permission"
+
+msgid "请检查画面配置和写入权限"
+msgstr "Check the screen config and write permission"
+
+msgid "选择图片"
+msgstr "Select image"
+
+msgid "选择模板配置文件"
+msgstr "Select template config file"
+
+msgid "更新失败"
+msgstr "Update failed"
+
+msgid "PC 点击需 Alt"
+msgstr "PC click needs Alt"
+
+msgid "导入模板区域"
+msgstr "Import template area"
+
+msgid "名称"
+msgstr "Name"
+
+msgid "画面信息"
+msgstr "Screen info"
+
+msgid "弹出表格"
+msgstr "Show table"
+
+msgid "解析失败"
+msgstr "Parse failed"
+
+msgid ""
+"\n"
+"\n"
+"快捷键：Ctrl+左键拖拽移动图片，滚轮缩放\n"
+"Ctrl+Z撤销，Ctrl+Shift+Z恢复，Del清除"
+msgstr ""
+"\n"
+"\n"
+"Shortcuts: Ctrl+left drag moves the image, wheel zooms\n"
+"Ctrl+Z undo, Ctrl+Shift+Z redo, Del clear"
+
+msgid "矩形模板：左键拖拽选择矩形区域，或单击两个对角点"
+msgstr ""
+"Rectangle template: left drag to select a rectangle, or click two opposite "
+"corners"
+
+msgid "像素颜色信息"
+msgstr "Pixel color info"
+
+msgid "模板管理"
+msgstr "Template management"
+
+msgid "画面"
+msgstr "Screen"
+
+msgid "模板名称"
+msgstr "Template name"
+
+msgid "微调"
+msgstr "Fine-tune"
+
+msgid "点击查看形状使用说明"
+msgstr "Click to see how shapes work"
+
+msgid "形状"
+msgstr "Shape"
+
+msgid "自动生成掩码"
+msgstr "Auto-generate mask"
+
+msgid "圆形模板：左键拖拽选择外接矩形，或单击圆心和边界点"
+msgstr ""
+"Circle template: left drag the bounding box, or click the center and an edge"
+" point"
+
+msgid "形状使用说明"
+msgstr "Shape instructions"
+
+msgid "保存配置"
+msgstr "Save config"
+
+msgid "保存模板"
+msgstr "Save template"
+
+msgid "保存掩码"
+msgstr "Save mask"
+
+msgid "移动"
+msgstr "Move"
+
+msgid "点位"
+msgstr "Points"
+
+msgid "模板原图"
+msgstr "Original template"
+
+msgid "模板掩码"
+msgstr "Template mask"
+
+msgid "模板抠图"
+msgstr "Template cutout"
+
+msgid "反向抠图"
+msgstr "Inverted cutout"
+
+msgid "清除点位"
+msgstr "Clear points"
+
+msgid "温馨提示"
+msgstr "Tip"
+
+msgid "请先选择或创建模板"
+msgstr "Select or create a template first"
+
+msgid "四边形模板：左键拖拽选择矩形区域，或依次单击四个顶点"
+msgstr ""
+"Quadrilateral template: left drag a rectangle, or click the four corners in "
+"order"
+
+msgid "多边形模板：左键单击添加顶点，或拖拽添加矩形顶点"
+msgstr ""
+"Polygon template: left click to add vertices, or drag to add rectangle "
+"vertices"
+
+msgid "多矩形模板：左键拖拽添加矩形区域，或单击添加点位"
+msgstr ""
+"Multi-rectangle template: left drag to add rectangles, or click to add "
+"points"
+
+msgid "左键单击添加点位，右键显示颜色信息"
+msgstr "Left click adds a point, right click shows color info"
+
+msgid "部分导入失败"
+msgstr "Some items failed to import"
+
+msgid "正在发送测试消息..."
+msgstr "Sending test message..."
+
+msgid "绑定 QQ 机器人"
+msgstr "Link QQ bot"
+
+msgid "切换窗口"
+msgstr "Switch window"
+
+msgid "收起悬浮窗"
+msgstr "Collapse overlay"
+
+msgid "展开悬浮窗"
+msgstr "Expand overlay"
+
+msgid "1 号位"
+msgstr "Slot 1"
+
+msgid "进入自由训练，建议编队：目标角色、2 号位安比、3 号位妮可。截图时目标角色为当前操作的角色，即左上角的大头像"
+msgstr ""
+"Enter free training, suggested team: target agent, Anby in slot 2, Nicole in"
+" slot 3. In the screenshot the target agent is the active one (large "
+"portrait, top left)"
+
+msgid "2 号位"
+msgstr "Slot 2"
+
+msgid "使用同样的编队，切换角色，让目标角色出现在大头像右侧的第一个小头像"
+msgstr ""
+"With the same team, switch agents so the target appears as the first small "
+"portrait right of the large one"
+
+msgid "连携"
+msgstr "Chain Attack"
+
+msgid "使用同样的编队，在自由训练中触发目标角色的连携技（{side}）"
+msgstr ""
+"With the same team, trigger the target agent's Chain Attack in free training"
+" ({side})"
+
+msgid "快速支援"
+msgstr "Quick Assist"
+
+msgid "使用同样的编队，在自由训练中触发目标角色的快速支援"
+msgstr ""
+"With the same team, trigger the target agent's Quick Assist in free training"
+
+msgid "菜单 > 更多 > 预备编队，目标角色在 1 号队伍 1 号位"
+msgstr "Menu > More > Preset teams, target agent in slot 1 of team 1"
+
+msgid "展开/收起悬浮窗"
+msgstr "Expand/collapse overlay"
+
+msgid "战斗画面"
+msgstr "Combat screen"
+
+msgid "连携技-1"
+msgstr "Chain Attack-1"
+
+msgid "连携技-2"
+msgstr "Chain Attack-2"
+
+msgid "代理人模板生成"
+msgstr "Agent template generator"
+
+msgid "代理人模板"
+msgstr "Agent templates"
+
+msgid "代理人英文名"
+msgstr "Agent English name"
+
+msgid "快捷键"
+msgstr "Shortcut"
+
+msgid "左侧"
+msgstr "Left side"
+
+msgid "右侧"
+msgstr "Right side"
+
+msgid "重拍"
+msgstr "Retake"
+
+msgid "从文件选择"
+msgstr "Choose from file"
+
+msgid "无法读取 Git 提交记录"
+msgstr "Cannot read Git commit history"
+
+msgid "放弃未保存的截图？"
+msgstr "Discard unsaved screenshot?"
+
+msgid "放弃"
+msgstr "Discard"
+
+msgid "只能用小写字母、数字和下划线，以字母开头"
+msgstr ""
+"Only lowercase letters, digits and underscores, starting with a letter"
+
+msgid "选择截图"
+msgstr "Select screenshot"
+
+msgid "已保存"
+msgstr "Saved"
+
+msgid "悬浮窗"
+msgstr "Overlay"
+
+msgid "这个名称已存在"
+msgstr "This name already exists"
+
+msgid "没找到游戏窗口"
+msgstr "Game window not found"
+
+msgid "截图失败"
+msgstr "Screenshot failed"
+
+msgid "无法读取这张图片"
+msgstr "Cannot read this image"
+
+msgid "缺少参考模板"
+msgstr "Reference template missing"
+
+msgid "部分模板没有保存"
+msgstr "Some templates were not saved"
+
+msgid "删除 {name}？"
+msgstr "Delete {name}?"
+
+msgid "自定义"
+msgstr "Custom"
+
+msgid "截图键修饰键"
+msgstr "Screenshot key modifier"
+
+msgid "搜索已有代理人"
+msgstr "Search existing agents"
+
+msgid "加入"
+msgstr "Add"
+
+msgid "筛选当前列表"
+msgstr "Filter this list"
+
+msgid "没有未提交的代理人，可新建或搜索加入已有代理人"
+msgstr "No uncommitted agents; create one or search to add an existing one"
+
+msgid "未设置"
+msgstr "Not set"
+
+msgid "移出列表"
+msgstr "Remove from list"
+
+msgid "截图助手"
+msgstr "Screenshot helper"
+
+msgid "截图间隔(秒)"
+msgstr "Screenshot interval (s)"
+
+msgid "持续时间(秒)"
+msgstr "Duration (s)"
+
+msgid "保存截图按键"
+msgstr "Screenshot save key"
+
+msgid "按下后，保存 持续时间(秒) 内的截图，用于捕捉漏判"
+msgstr ""
+"When pressed, saves screenshots for the duration (s), to catch missed "
+"detections"
+
+msgid "闪避检测"
+msgstr "Dodge detection"
+
+msgid "脚本识别黄光红光时，自动截图，用于捕捉误判"
+msgstr ""
+"Take a screenshot when yellow/red flashes are detected, to catch false "
+"positives"
+
+msgid "按键前截图"
+msgstr "Screenshot before key press"
+
+msgid "开启时截图按键之前的画面，关闭时截图按键之后的画面"
+msgstr "On: capture the frame before the key press; off: capture after"
+
+msgid "小地图朝向检测"
+msgstr "Minimap direction detection"
+
+msgid "无法计算朝向时截图"
+msgstr "Screenshot when direction cannot be computed"
+
+msgid "图标编辑器"
+msgstr "Icon editor"
+
+msgid "图标名称"
+msgstr "Icon name"
+
+msgid "X坐标"
+msgstr "X coordinate"
+
+msgid "Y坐标"
+msgstr "Y coordinate"
+
+msgid "传送X"
+msgstr "Teleport X"
+
+msgid "传送Y"
+msgstr "Teleport Y"
+
+msgid "提示：点击表格行可在主窗口地图上高亮对应图标位置；选中行后可设置传送坐标或删除图标"
+msgstr ""
+"Tip: click a table row to highlight its icon on the main map; with a row "
+"selected you can set the teleport point or delete the icon"
+
+msgid "设置传送坐标"
+msgstr "Set teleport point"
+
+msgid "将主窗口当前计算坐标设置为选中图标的传送坐标"
+msgstr ""
+"Use the main window's current position as the teleport point of the selected"
+" icon"
+
+msgid "删除图标"
+msgstr "Delete icon"
+
+msgid "删除选中的图标"
+msgstr "Delete the selected icon"
+
+msgid "保存图标名称修改"
+msgstr "Save icon name changes"
+
+msgid "取消修改并关闭"
+msgstr "Discard changes and close"
+
+msgid "无法获取主窗口坐标"
+msgstr "Cannot get the main window position"
+
+msgid "当前没有可用的计算坐标"
+msgstr "No computed position available"
+
+msgid "MCP server 未运行"
+msgstr "MCP server not running"
+
+msgid "服务未连接"
+msgstr "Service not connected"
+
+msgid "; 耗时="
+msgstr "; elapsed="
+
+msgid "MCP server 已停止"
+msgstr "MCP server stopped"
+
+msgid "探测服务"
+msgstr "Check service"
+
+msgid "启动服务"
+msgstr "Start service"
+
+msgid "停止服务"
+msgstr "Stop service"
+
+msgid "重启服务"
+msgstr "Restart service"
+
+msgid "刷新当前运行状态"
+msgstr "Refresh run status"
+
+msgid "MCP 服务"
+msgstr "MCP service"
+
+msgid "端口"
+msgstr "Port"
+
+msgid "仅监听 127.0.0.1"
+msgstr "Listen on 127.0.0.1 only"
+
+msgid "服务状态"
+msgstr "Service status"
+
+msgid "尚未探测"
+msgstr "Not checked yet"
+
+msgid "MCP 地址"
+msgstr "MCP address"
+
+msgid "服务操作"
+msgstr "Service actions"
+
+msgid "服务控制"
+msgstr "Service control"
+
+msgid "按当前端口管理本机 zzz_od.backend.entry.server 进程"
+msgstr "Manage the local zzz_od.backend.entry.server process on this port"
+
+msgid "当前运行状态"
+msgstr "Current run status"
+
+msgid "尚未读取"
+msgstr "Not read yet"
+
+msgid "运行消息"
+msgstr "Run messages"
+
+msgid "MCP 服务操作和运行状态消息会显示在这里"
+msgstr "MCP service actions and run status messages appear here"
+
+msgid "MCP 服务操作仍在执行，将在后台继续完成"
+msgstr "The MCP action is still running and will finish in the background"
+
+msgid "已有 MCP 服务操作正在执行"
+msgstr "An MCP action is already running"
+
+msgid "执行中..."
+msgstr "Running..."
+
+msgid "读取中..."
+msgstr "Reading..."
+
+msgid "启动 F9"
+msgstr "Start F9"
+
+msgid "停止 F10"
+msgstr "Stop F10"
+
+msgid "重启 F11"
+msgstr "Restart F11"
+
+msgid "状态已刷新"
+msgstr "Status refreshed"
+
+msgid "在 config/auto_battle_operation 文件夹"
+msgstr "In the config/auto_battle_operation folder"
+
+msgid "不断重复指令 确保可以连贯执行"
+msgstr "Repeat commands so they run continuously"
+
+msgid "仅决定当前功能是否启用后台模式，配置与全局的后台模式共享。配置更改请前往「设置 → 游戏设置」"
+msgstr ""
+"Only controls background mode for this feature; the settings are shared with"
+" the global background mode. Change them in Settings → Game settings"
+
+msgid "未找到文件"
+msgstr "File not found"
+
+msgid "文件可能已被移动或删除"
+msgstr "The file may have been moved or deleted"
+
+msgid "保存路线列表失败"
+msgstr "Failed to save route list"
+
+msgid "删除路线列表失败"
+msgstr "Failed to delete route list"
+
+msgid "空闲"
+msgstr "Idle"
+
+msgid "危局强袭战"
+msgstr "Deadly Assault"
+
+msgid "启动器版本"
+msgstr "Launcher version"
+
+msgid "绝区零 一条龙"
+msgstr "ZZZ OneDragon"

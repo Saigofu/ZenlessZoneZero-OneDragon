@@ -133,9 +133,9 @@ class SettingGameInterface(VerticalScrollInterface):
         self.overlay_opacity_opt.value_changed.connect(self._on_overlay_appearance_changed)
         overlay_group.addSettingCard(self.overlay_opacity_opt)
 
-        self.overlay_log_width_opt = LevelSlider(levels=5, title='宽')
+        self.overlay_log_width_opt = LevelSlider(levels=5, title=gt('宽'))
         self.overlay_log_width_opt.value_changed.connect(self._on_overlay_appearance_changed)
-        self.overlay_log_height_opt = LevelSlider(levels=5, title='高')
+        self.overlay_log_height_opt = LevelSlider(levels=5, title=gt('高'))
         self.overlay_log_height_opt.value_changed.connect(self._on_overlay_appearance_changed)
         self.overlay_log_size_card = MultiLineSettingCard(
             icon=FluentIcon.ZOOM, title='日志面板大小',

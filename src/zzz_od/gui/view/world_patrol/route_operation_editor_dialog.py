@@ -35,7 +35,7 @@ class RouteOperationEditorDialog(QDialog):
         # 创建表格
         self.table = QTableWidget()
         self.table.setColumnCount(4)
-        self.table.setHorizontalHeaderLabels(['序号', '操作类型', '数据1', '数据2'])
+        self.table.setHorizontalHeaderLabels([gt('序号'), gt('操作类型'), gt('数据1'), gt('数据2')])
         
         # 设置表格列宽
         header = self.table.horizontalHeader()
@@ -155,7 +155,7 @@ class RouteOperationEditorDialog(QDialog):
         """删除选中的操作"""
         current_row = self.table.currentRow()
         if 0 <= current_row < len(self.current_op_list):
-            reply = QMessageBox.question(self, '确认删除', 
+            reply = QMessageBox.question(self, gt('确认删除'), 
                                        f'确定要删除第{current_row}个操作吗？',
                                        QMessageBox.StandardButton.Yes | QMessageBox.StandardButton.No)
             if reply == QMessageBox.StandardButton.Yes:

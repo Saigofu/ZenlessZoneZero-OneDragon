@@ -97,7 +97,7 @@ class GameAccountConfig(YamlConfig):
 
     @property
     def game_language(self) -> str:
-        return self.get('game_language', GameLanguageEnum.CN.value.value)
+        return self.get('game_language', GameLanguageEnum.EN.value.value)
 
     @game_language.setter
     def game_language(self, new_value: str) -> None:

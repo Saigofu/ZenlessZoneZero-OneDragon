@@ -36,7 +36,7 @@ class IconEditorDialog(QDialog):
         # 创建表格
         self.table = QTableWidget()
         self.table.setColumnCount(6)
-        self.table.setHorizontalHeaderLabels(['图标名称', '模板ID', 'X坐标', 'Y坐标', '传送X', '传送Y'])
+        self.table.setHorizontalHeaderLabels([gt('图标名称'), gt('模板ID'), gt('X坐标'), gt('Y坐标'), gt('传送X'), gt('传送Y')])
         
         # 设置表格属性
         self.table.setSelectionBehavior(QAbstractItemView.SelectRows)
@@ -226,7 +226,7 @@ class IconEditorDialog(QDialog):
             icon = self.current_icon_list[self.selected_row]
             reply = QMessageBox.question(
                 self,
-                '确认删除',
+                gt('确认删除'),
                 f'确定要删除图标 "{icon.icon_name}" ({icon.template_id}) 吗？\n此操作不可撤销。',
                 QMessageBox.Yes | QMessageBox.No,
                 QMessageBox.No

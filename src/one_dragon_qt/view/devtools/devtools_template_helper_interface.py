@@ -400,8 +400,8 @@ class DevtoolsTemplateHelperInterface(VerticalScrollInterface, HistoryMixin):
             TeachingTip.create(
                 target=self.template_shape_opt,
                 icon=InfoBarIcon.WARNING,
-                title='温馨提示',
-                content="请先选择或创建模板",
+                title=gt('温馨提示'),
+                content=gt("请先选择或创建模板"),
                 isClosable=True,
                 tailPosition=TeachingTipTailPosition.RIGHT,
                 duration=3000,
@@ -430,7 +430,7 @@ class DevtoolsTemplateHelperInterface(VerticalScrollInterface, HistoryMixin):
         TeachingTip.create(
             target=self.template_shape_opt,
             icon=InfoBarIcon.SUCCESS,
-            title='形状使用说明',
+            title=gt('形状使用说明'),
             content=help_text,
             isClosable=True,
             tailPosition=TeachingTipTailPosition.RIGHT,
@@ -895,7 +895,7 @@ class DevtoolsTemplateHelperInterface(VerticalScrollInterface, HistoryMixin):
                    f"RGB: ({rgb_color[0]}, {rgb_color[1]}, {rgb_color[2]})\n"
                    f"HSV: ({hsv_color[0]}, {hsv_color[1]}, {hsv_color[2]})")
 
-        QMessageBox.information(self, "像素颜色信息", message)
+        QMessageBox.information(self, gt("像素颜色信息"), message)
 
     def keyPressEvent(self, event: QKeyEvent) -> None:
         """

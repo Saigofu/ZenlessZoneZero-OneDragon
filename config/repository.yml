@@ -12,15 +12,15 @@ repositories:
   options:
     github:
       label: GitHub
-      url: "https://github.com/OneDragon-Anything/ZenlessZoneZero-OneDragon.git"
+      url: "https://github.com/Saigofu/ZenlessZoneZero-OneDragon.git"
       use_proxy: true
     cnb:
       label: CNB
-      url: "https://cnb.cool/OneDragon-Anything/ZenlessZoneZero-OneDragon.git"
+      url: "https://github.com/Saigofu/ZenlessZoneZero-OneDragon.git"
       use_proxy: false
     gitee:
       label: Gitee
-      url: "https://gitee.com/OneDragon-Anything/ZenlessZoneZero-OneDragon.git"
+      url: "https://github.com/Saigofu/ZenlessZoneZero-OneDragon.git"
       use_proxy: false
 env_source:
   default: cnb

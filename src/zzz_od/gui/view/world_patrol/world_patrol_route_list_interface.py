@@ -333,7 +333,7 @@ class WorldPatrolRouteListInterface(VerticalScrollInterface):
 
         # 显示可用路线选择对话框
         if not self.available_routes:
-            QMessageBox.information(self, '提示', '当前区域没有可用路线')
+            QMessageBox.information(self, gt('提示'), gt('当前区域没有可用路线'))
             return
 
         selected_route = self.source_route_list_widget.currentItem().data(Qt.ItemDataRole.UserRole)
@@ -347,7 +347,7 @@ class WorldPatrolRouteListInterface(VerticalScrollInterface):
             return
 
         if not self.available_routes:
-            QMessageBox.information(self, '提示', '当前区域没有可用路线')
+            QMessageBox.information(self, gt('提示'), gt('当前区域没有可用路线'))
             return
 
         route_indices = [route.idx for route in self.available_routes]

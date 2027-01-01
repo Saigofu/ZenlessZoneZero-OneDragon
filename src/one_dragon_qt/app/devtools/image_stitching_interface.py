@@ -233,7 +233,7 @@ class ImageStitchingInterface(VerticalScrollInterface):
         支持多种图像格式，自动转换为RGB格式。
         """
         file_path, _ = QFileDialog.getOpenFileName(
-            self, '选择底图', '',
+            self, gt('选择底图'), '',
             'Image Files (*.png *.jpg *.jpeg *.bmp *.tiff)'
         )
 
@@ -261,7 +261,7 @@ class ImageStitchingInterface(VerticalScrollInterface):
         加载后自动根据拼接方向进行初始拼接。
         """
         file_path, _ = QFileDialog.getOpenFileName(
-            self, '选择第二张图', '',
+            self, gt('选择第二张图'), '',
             'Image Files (*.png *.jpg *.jpeg *.bmp *.tiff)'
         )
 
@@ -439,7 +439,7 @@ class ImageStitchingInterface(VerticalScrollInterface):
             return
 
         file_path, _ = QFileDialog.getSaveFileName(
-            self, '保存图像', '',
+            self, gt('保存图像'), '',
             'PNG Files (*.png);;JPG Files (*.jpg);;All Files (*)'
         )
 
@@ -447,7 +447,7 @@ class ImageStitchingInterface(VerticalScrollInterface):
             try:
                 cv2_utils.save_image(self.base_image, file_path)
                 log.info(f'图像保存成功: {file_path}')
-                QMessageBox.information(self, '成功', '图像保存成功')
+                QMessageBox.information(self, gt('成功'), gt('图像保存成功'))
 
             except Exception as e:
                 QMessageBox.warning(self, '错误', f'保存失败: {str(e)}')
@@ -458,8 +458,8 @@ class ImageStitchingInterface(VerticalScrollInterface):
         清空所有已加载的图像（底图、第二张图、合并结果）并重置所有参数。
         操作前会显示确认对话框以防止误操作。
         """
-        reply = QMessageBox.question(self, '确认清空',
-                                   '确定要清空所有图像吗？',
+        reply = QMessageBox.question(self, gt('确认清空'),
+                                   gt('确定要清空所有图像吗？'),
                                    QMessageBox.StandardButton.Yes | QMessageBox.StandardButton.No)
         if reply == QMessageBox.StandardButton.Yes:
             self.base_image = None

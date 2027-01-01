@@ -83,6 +83,8 @@ class OneDragonContext(ContextEventBus, OneDragonEnvContext):
         if self.one_dragon_config.current_active_instance is None:
             self.one_dragon_config.create_new_instance(True)
         self.current_instance_idx = self.one_dragon_config.current_active_instance.idx
+        # 界面在 init() 完成前就开始构建，语言须在此确定，否则导航栏停留在中文
+        self._load_languages()
         self.debug_trace_bus: DebugTraceBus = DebugTraceBus()
         """通用调试 trace 总线"""
 
@@ -122,6 +124,14 @@ class OneDragonContext(ContextEventBus, OneDragonEnvContext):
         self._registration_refresh_listening: bool = False
         self._application_registered: bool = False  # 应用是否注册完毕
         self.ready_for_application: bool = False  # 初始化完成 可以运行应用了
+
+    def _load_languages(self) -> None:
+        """按配置设置界面语言与游戏语言。"""
+        if self.custom_config.ui_language == UILanguageEnum.AUTO.value.value:
+            i18_utils.detect_and_set_default_language()
+        else:
+            i18_utils.update_default_lang(self.custom_config.ui_language)
+        i18_utils.update_game_lang(self.game_account_config.game_language)
 
     #------------------- 需要懒加载的都使用 @cached_property -------------------#
 
@@ -426,11 +436,8 @@ class OneDragonContext(ContextEventBus, OneDragonEnvContext):
         try:
             self.ready_for_application = False
 
-            if self.custom_config.ui_language == UILanguageEnum.AUTO.value.value:
-                i18_utils.detect_and_set_default_language()
-            else:
-                i18_utils.update_default_lang(self.custom_config.ui_language)
-            i18_utils.update_game_lang(self.game_account_config.game_language)
+            self._load_languages()
+            log.info('游戏语言: %s', self.game_account_config.game_language)
 
             log_utils.set_log_level(logging.DEBUG if self.env_config.is_debug else logging.INFO)
 

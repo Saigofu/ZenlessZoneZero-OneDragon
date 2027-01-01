@@ -378,7 +378,7 @@ class ImageMattingInterface(VerticalScrollInterface):
         
         file_path, _ = QFileDialog.getSaveFileName(
             self,
-            '保存扣图结果',
+            gt('保存扣图结果'),
             default_path,
             "PNG files (*.png);;JPEG files (*.jpg);;All files (*.*)"
         )
@@ -391,7 +391,7 @@ class ImageMattingInterface(VerticalScrollInterface):
                 # 转换为BGR格式保存
                 result_bgr = cv2.cvtColor(self.result_image, cv2.COLOR_RGB2BGR)
                 cv2.imwrite(file_path, result_bgr)
-                QMessageBox.information(self, '成功', '扣图结果已保存')
+                QMessageBox.information(self, gt('成功'), gt('扣图结果已保存'))
             except Exception as e:
                 QMessageBox.critical(self, '错误', f'保存失败: {str(e)}')
 
@@ -406,7 +406,7 @@ class ImageMattingInterface(VerticalScrollInterface):
         
         file_path, _ = QFileDialog.getSaveFileName(
             self,
-            '保存掩码图',
+            gt('保存掩码图'),
             default_path,
             "PNG files (*.png);;All files (*.*)"
         )
@@ -417,7 +417,7 @@ class ImageMattingInterface(VerticalScrollInterface):
                 ImageMattingInterface.last_save_directory = os.path.dirname(file_path)
                 
                 cv2.imwrite(file_path, self.mask_image)
-                QMessageBox.information(self, '成功', '掩码图已保存')
+                QMessageBox.information(self, gt('成功'), gt('掩码图已保存'))
             except Exception as e:
                 QMessageBox.critical(self, '错误', f'保存失败: {str(e)}')
 
