@@ -201,3 +201,6 @@ msgstr "Fruit Foam Latte"
 
 msgid "果泡拿提（淡）"
 msgstr "Fruit Foam Latte (Mild)"
+
+msgid "跳过"
+msgstr "Skip"
