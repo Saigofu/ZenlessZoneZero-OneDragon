@@ -176,22 +176,23 @@ class CoffeeApp(ZApplication):
 
         for lcs_percent in [0.8, 0.6, 0.4]:
             for coffee_name in to_choose_list:
-                results = difflib.get_close_matches(gt(coffee_name, 'game'), ocr_result_list, n=1)
+                game_name: str = gt(coffee_name, 'game')
+                results = difflib.get_close_matches(game_name, ocr_result_list, n=1)
                 if results is None or len(results) == 0:
                     continue
 
-                if not str_utils.find_by_lcs(gt(coffee_name, 'game'), results[0], percent=lcs_percent):
+                if not str_utils.find_by_lcs(game_name, results[0], percent=lcs_percent):
                     continue
 
                 # 对于浓淡二字特殊判断
-                if coffee_name.find('浓') > -1 and results[0].find('浓') == -1:
+                if game_name.find('浓') > -1 and results[0].find('浓') == -1:
                     continue
-                if results[0].find('浓') > -1 and coffee_name.find('浓') == -1:
+                if results[0].find('浓') > -1 and game_name.find('浓') == -1:
                     continue
 
-                if coffee_name.find('淡') > -1 and results[0].find('淡') == -1:
+                if game_name.find('淡') > -1 and results[0].find('淡') == -1:
                     continue
-                if results[0].find('淡') > -1 and coffee_name.find('淡') == -1:
+                if results[0].find('淡') > -1 and game_name.find('淡') == -1:
                     continue
 
                 mrl = mrl_list[ocr_result_list.index(results[0])]

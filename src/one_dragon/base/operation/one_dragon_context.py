@@ -430,6 +430,7 @@ class OneDragonContext(ContextEventBus, OneDragonEnvContext):
                 i18_utils.detect_and_set_default_language()
             else:
                 i18_utils.update_default_lang(self.custom_config.ui_language)
+            i18_utils.update_game_lang(self.game_account_config.game_language)
 
             log_utils.set_log_level(logging.DEBUG if self.env_config.is_debug else logging.INFO)
 
@@ -587,6 +588,7 @@ class OneDragonContext(ContextEventBus, OneDragonEnvContext):
         for prop in to_clear_props:
             if prop in self.__dict__:
                 del self.__dict__[prop]
+        i18_utils.update_game_lang(self.game_account_config.game_language)
 
     def init_ocr(self) -> None:
         """

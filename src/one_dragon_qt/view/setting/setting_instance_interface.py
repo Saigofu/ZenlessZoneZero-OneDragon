@@ -18,13 +18,13 @@ from qfluentwidgets import (
     ToolButton,
 )
 
-from one_dragon.base.config.game_account_config import GameRegionEnum
+from one_dragon.base.config.game_account_config import GameLanguageEnum, GameRegionEnum
 from one_dragon.base.config.one_dragon_config import (
     OneDragonInstance,
     RunInOneDragonApp,
 )
 from one_dragon.base.operation.one_dragon_context import OneDragonContext
-from one_dragon.utils.i18_utils import gt
+from one_dragon.utils.i18_utils import gt, update_game_lang
 from one_dragon.utils.log_utils import log
 from one_dragon_qt.widgets.column import Column
 from one_dragon_qt.widgets.combo_box import ComboBox
@@ -272,6 +272,9 @@ class SettingInstanceInterface(VerticalScrollInterface):
         self.game_region_opt.init_with_adapter(
             self.ctx.game_account_config.get_prop_adapter("game_region")
         )
+        self.game_language_opt.init_with_adapter(
+            self.ctx.game_account_config.get_prop_adapter("game_language")
+        )
         self.game_account_opt.init_with_adapter(
             self.ctx.game_account_config.get_prop_adapter("account")
         )
@@ -333,6 +336,12 @@ class SettingInstanceInterface(VerticalScrollInterface):
         )
         self.game_region_opt.value_changed.connect(self.on_game_region_opt_changed)
         instance_settings_group.addSettingCard(self.game_region_opt)
+
+        self.game_language_opt = ComboBoxSettingCard(
+            icon=FluentIcon.LANGUAGE, title="Game Language", options_enum=GameLanguageEnum
+        )
+        self.game_language_opt.value_changed.connect(self._on_game_language_changed)
+        instance_settings_group.addSettingCard(self.game_language_opt)
 
         self.game_account_opt = TextSettingCard(
             icon=FluentIcon.PEOPLE,
@@ -446,6 +455,9 @@ class SettingInstanceInterface(VerticalScrollInterface):
             self.game_password_opt.show()
             self.help_bilibili_opt.hide()
             self.bilibili_account_name.hide()
+
+    def _on_game_language_changed(self, _: int, value: str) -> None:
+        update_game_lang(value)
 
     def on_game_region_opt_changed(self, _, value):
         self.set_ui_of_game_region(value)

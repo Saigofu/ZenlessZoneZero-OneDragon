@@ -2,7 +2,7 @@ import difflib
 import re
 from typing import Optional, List, Tuple
 
-from one_dragon.utils.i18_utils import gt
+from one_dragon.utils.i18_utils import gt, is_english_game
 
 _WITH_CHINESE_PATTERN = re.compile(r'[\u4e00-\u9fff]+')
 
@@ -36,6 +36,11 @@ def find_by_lcs(source: str, target: str, percent: float = 0.3,
     """
     if source is None or target is None or len(source) == 0 or len(target) == 0:
         return False
+    if is_english_game() and source.isascii():
+        # 英文字母重复率高，阈值太低会误匹配；OCR 还经常漏掉空格
+        source = source.replace(' ', '')
+        target = target.replace(' ', '')
+        percent = max(percent, 0.8)
     source_usage = source.lower() if ignore_case else source
     target_usage = target.lower() if ignore_case else target
 

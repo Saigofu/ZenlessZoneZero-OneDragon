@@ -1,5 +1,119 @@
+#
 msgid ""
 msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+msgid "邮件"
+msgstr "Mail"
+
+msgid "全部领取"
+msgstr "Claim All"
+
+msgid "确认"
+msgstr "Confirm"
+
+msgid "取消"
+msgstr "Cancel"
+
+msgid "更多"
+msgstr "More"
+
+msgid "仓库"
+msgstr "Storage"
+
+msgid "绳网"
+msgstr "Inter-Knot"
+
+msgid "今日最大活跃度"
+msgstr "Max Engagement Today"
+
+msgid "日常"
+msgstr "Errands"
+
+msgid "训练"
+msgstr "Training"
+
+msgid "作战"
+msgstr "Combat"
+
+msgid "战术"
+msgstr "Tactics"
+
+msgid "恢复电量"
+msgstr "Restore Battery Charge"
+
+msgid "点单"
+msgstr "Order"
+
+msgid "汀曼特调"
+msgstr "Tin Master Special"
+
+msgid "汀曼大师"
+msgstr "Tin Master"
+
+msgid "刮刮卡"
+msgstr "Scratch Card"
+
+msgid "六分街"
+msgstr "Sixth Street"
+
+msgid "录像店"
+msgstr "Video Store"
+
+msgid "澄辉坪"
+msgstr "Failume Heights"
+
+msgid "布亚斯特城区"
+msgstr "Booastrum District"
+
+msgid "奥蒙德研究站"
+msgstr "Omond Research Station"
+
+msgid "HIA俱乐部"
+msgstr "HIA Club"
+
+msgid "斯科特哨站"
+msgstr "Scott Outpost"
+
+msgid "热望角"
+msgstr "Reverb Arena"
+
+msgid "光映广场"
+msgstr "Lumina Square"
+
+msgid "黑雁工地旧址"
+msgstr "Brant Street Construction Site"
+
+msgid "野火镇"
+msgstr "Blazewood"
+
+msgid "厄匹斯港"
+msgstr "Port Elpis"
+
+msgid "[空洞]航天城"
+msgstr "[Hollow] Aerospace City"
+
+msgid "浓缩咖啡"
+msgstr "Espresso"
+
+msgid "快捷导航"
+msgstr "Quick Nav"
+
+msgid "按自己的步调度过这一天"
+msgstr "Spend the day at my own"
+
+msgid "更多功能"
+msgstr "More Features"
+
+msgid "预备编队"
+msgstr "Preset Config"
+
+msgid "兑换码"
+msgstr "Redemption"
+
+msgid "绮梦度假村"
+msgstr "Fantasy Resort"
+
+msgid "芭莱大厦前"
+msgstr "Ballet Twins Road"

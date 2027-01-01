@@ -1,6 +1,6 @@
 from one_dragon.base.operation.operation_node import operation_node
 from one_dragon.base.operation.operation_round_result import OperationRoundResult
-from one_dragon.utils.i18_utils import gt
+from one_dragon.utils.i18_utils import gt, is_english_game
 from zzz_od.context.zzz_context import ZContext
 from zzz_od.operation.zzz_operation import ZOperation
 
@@ -41,8 +41,20 @@ class WaitNormalWorld(ZOperation):
         if result.is_success:
             return self.round_success(result.status)
 
+        # 英文客户端左上角显示的是星期缩写（如 Sun.），没有统一的关键字可以翻译
+        if is_english_game() and self._has_english_weekday():
+            return self.round_success('星期')
+
         # 只检测一次直接返回
         if self.check_once:
             return self.round_fail('未到达大世界')
 
         return self.round_retry('未到达大世界', wait=1)
+
+    def _has_english_weekday(self) -> bool:
+        area = self.ctx.screen_loader.get_area('大世界', '星期')
+        ocr_result_list = self.ctx.ocr_service.get_ocr_result_list(
+            self.last_screenshot, rect=area.rect, crop_first=False,
+        )
+        weekdays: tuple[str, ...] = ('mon.', 'tue.', 'wed.', 'thu.', 'fri.', 'sat.', 'sun.')
+        return any(i.data.strip().lower() in weekdays for i in ocr_result_list)

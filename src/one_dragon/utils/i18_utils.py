@@ -6,6 +6,7 @@ from one_dragon.utils import os_utils
 
 _gt = {}
 _default_lang = 'zh'
+_game_lang = 'zh'
 
 
 def detect_language():
@@ -50,7 +51,7 @@ def gt(msg: str | None, model: str = 'ui', lang: str | None = None) -> str:
     if msg is None or len(msg) == 0:
         return ''
     if lang is None:
-        lang = _default_lang
+        lang = _game_lang if model == 'game' else _default_lang
     if model not in _gt:
         _gt[model] = {}
     if lang not in _gt[model]:
@@ -69,14 +70,21 @@ def coalesce_gt(msg: str | None, default: str, model: str = 'ui', lang: str | No
     :param lang:
     :return:
     """
-    if lang is None:
-        lang = _default_lang
     return gt(msg if msg is not None else default, model, lang)
 
 
 def update_default_lang(lang: str):
     global _default_lang
     _default_lang = lang
+
+
+def update_game_lang(game_language: str) -> None:
+    global _game_lang
+    _game_lang = 'en' if game_language == 'en' else 'zh'
+
+
+def is_english_game() -> bool:
+    return _game_lang == 'en'
 
 
 def get_default_lang() -> str:
