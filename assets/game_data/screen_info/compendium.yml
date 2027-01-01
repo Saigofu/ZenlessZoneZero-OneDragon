@@ -131,9 +131,9 @@ area_list:
 - area_name: 前往列表
   id_mark: false
   pc_rect:
-  - 1312
+  - 1400
   - 334
-  - 1646
+  - 1560
   - 890
   text: ''
   lcs_percent: 0.5

@@ -1125,9 +1125,9 @@
   - area_name: 前往列表
     area_type: none
     pc_rect:
-    - 1312
+    - 1400
     - 334
-    - 1646
+    - 1560
     - 890
   - area_name: 目标列表-训练
     area_type: none
