@@ -95,6 +95,16 @@ class NodeStateProxy:
         return self.result.is_fail if self.result is not None else False
 
 
+def _status_text(status: str | None) -> str:
+    """翻译日志里的状态文本；「未找到 区域名」是运行时拼接的，须分段翻译。"""
+    if not status:
+        return ''
+    prefix = '未找到 '
+    if status.startswith(prefix):
+        return f'{gt("未找到")} {gt(status[len(prefix):])}'
+    return gt(status)
+
+
 class Operation(OperationBase):
 
     STATUS_TIMEOUT: ClassVar[str] = '执行超时'
@@ -700,7 +710,7 @@ class Operation(OperationBase):
             self._wait_streak_last_summary_time = now
             self._wait_streak_status = status_text
             if not mute:
-                log.info('%s 节点 %s 开始等待 原因=%s', self.display_name, node_name, status_text)
+                log.info(gt('%s 节点 %s 开始等待 原因=%s'), self.display_name, gt(node_name), _status_text(status_text))
             return
         self._wait_streak_rounds += 1
         self._wait_streak_status = status_text
@@ -708,8 +718,8 @@ class Operation(OperationBase):
             return
         self._wait_streak_last_summary_time = now
         log.info(
-            '%s 节点 %s 仍在等待 原因=%s 已等待 %d 轮 耗时=%.1fs',
-            self.display_name, node_name, status_text,
+            gt('%s 节点 %s 仍在等待 原因=%s 已等待 %d 轮 耗时=%.1fs'),
+            self.display_name, gt(node_name), _status_text(status_text),
             self._wait_streak_rounds, now - self._wait_streak_start_time,
         )
 
@@ -724,8 +734,8 @@ class Operation(OperationBase):
         if mute:
             return
         log.info(
-            '%s 节点 %s 等待结束 共 %d 轮 耗时=%.1fs 最后原因=%s',
-            self.display_name, node_name, rounds, elapsed, status_text,
+            gt('%s 节点 %s 等待结束 共 %d 轮 耗时=%.1fs 最后原因=%s'),
+            self.display_name, gt(node_name), rounds, elapsed, _status_text(status_text),
         )
 
     def _finish_wait_streak_on_end(self) -> None:
@@ -756,16 +766,16 @@ class Operation(OperationBase):
         exception_logged: bool = False,
     ) -> None:
         """节点最终结果记录：重试预算与下一节点都确定后，一次写清原始结果、最终结果、原因、去向与耗时。"""
-        dest = '结束' if next_node is None else next_node.cn
-        exhausted_text = '（重试耗尽）' if retry_exhausted else ''
-        message = '%s 节点 %s 完成 原始结果=%s 最终结果=%s%s 原因=%s 去向=%s 耗时=%.1fs'
+        dest = gt('结束') if next_node is None else gt(next_node.cn)
+        exhausted_text = gt('（重试耗尽）') if retry_exhausted else ''
+        message = gt('%s 节点 %s 完成 原始结果=%s 最终结果=%s%s 原因=%s 去向=%s 耗时=%.1fs')
         args = (
             self.display_name,
-            node_name,
+            gt(node_name),
             raw_result.name,
             final_result.name,
             exhausted_text,
-            status_text,
+            _status_text(status_text),
             dest,
             self._node_elapsed_seconds(),
         )
@@ -914,7 +924,7 @@ class Operation(OperationBase):
         Returns:
             str: 格式化的显示名称。
         """
-        return f'指令[ {self.op_name} ]'
+        return gt('指令[ %s ]') % gt(self.op_name)
 
     def _is_active_stop(self, result: OperationResult) -> bool:
         """主动停止不算错误：上下文已停止或结果为人工结束。"""
@@ -930,17 +940,17 @@ class Operation(OperationBase):
         """
         self.ctx.unlisten_all_event(self)
         if result.success:
-            log.info('%s 执行成功 返回状态 %s', self.display_name, coalesce_gt(result.status, '成功', model='ui'))
+            log.info(gt('%s 执行成功 返回状态 %s'), self.display_name, _status_text(result.status or '成功'))
             level = "INFO"
         elif self._is_active_stop(result):
             # 主动停止不是错误，不按 ERROR 留证
-            log.info('%s 已停止 返回状态 %s', self.display_name, coalesce_gt(result.status, '停止', model='ui'))
+            log.info(gt('%s 已停止 返回状态 %s'), self.display_name, _status_text(result.status or '停止'))
             level = "INFO"
         else:
             # 子操作或节点已留证时，失败向上传播只记日志，避免重复截取同一现场。
             fault_id = current_fault_id()
             log.error(
-                '%s 执行失败 返回状态 %s', self.display_name, coalesce_gt(result.status, '失败', model='ui'),
+                gt('%s 执行失败 返回状态 %s'), self.display_name, _status_text(result.status or '失败'),
                 extra={
                     'fault_summary': bool(fault_id and fault_id != self._fault_before_round),
                     'fault_node': self._current_node.cn if self._current_node else '',

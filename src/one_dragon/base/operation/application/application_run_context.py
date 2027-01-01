@@ -436,7 +436,7 @@ class ApplicationRunContext:
         根据当前状态在暂停和运行之间切换，并发送相应的事件。
         """
         if self._run_state == ApplicationRunContextStateEnum.RUNNING:
-            log.info("暂停运行")
+            log.info(gt("暂停运行"))
             self._run_state = ApplicationRunContextStateEnum.PAUSE
             self.event_bus.dispatch_event(
                 ApplicationRunContextStateEventEnum.PAUSE, self._run_state

@@ -5387,3 +5387,339 @@ msgstr "Conditions"
 
 msgid "持续时间"
 msgstr "Duration"
+
+msgid "画面识别"
+msgstr "Screen detection"
+
+msgid "等待大世界加载"
+msgstr "Wait for open world"
+
+msgid "移动交互"
+msgstr "Move and interact"
+
+msgid "等待咖啡店加载"
+msgstr "Wait for café to load"
+
+msgid "对话选咖啡"
+msgstr "Talk and pick coffee"
+
+msgid "选择咖啡"
+msgstr "Choose coffee"
+
+msgid "点单"
+msgstr "Order"
+
+msgid "不占用点单确认"
+msgstr "Confirm order (free)"
+
+msgid "点单后跳过"
+msgstr "Skip after ordering"
+
+msgid "电量确认"
+msgstr "Charge confirmation"
+
+msgid "打开邮件"
+msgstr "Open mail"
+
+msgid "全部领取"
+msgstr "Claim all"
+
+msgid "返回菜单"
+msgstr "Back to menu"
+
+msgid "快捷手册-日常"
+msgstr "Quick Nav - Daily"
+
+msgid "点击奖励"
+msgstr "Click reward"
+
+msgid "查看奖励结果"
+msgstr "Check reward result"
+
+msgid "识别活跃度"
+msgstr "Read engagement"
+
+msgid "完成后返回大世界"
+msgstr "Return to world when done"
+
+msgid "出战"
+msgstr "Deploy"
+
+msgid "确认脱离卡死"
+msgstr "Confirm unstuck"
+
+msgid "打开地图"
+msgstr "Open map"
+
+msgid "执行传送"
+msgstr "Teleport"
+
+msgid "未提供打开游戏方式"
+msgstr "No way to open the game was given"
+
+msgid "未匹配到目标文本"
+msgstr "Target text not matched"
+
+msgid "当前节点为空"
+msgstr "Current node is empty"
+
+msgid "未指定画面区域"
+msgstr "No screen area specified"
+
+msgid "初始化失败"
+msgstr "Initialization failed"
+
+msgid "人工结束"
+msgstr "Stopped manually"
+
+msgid "节点处理函数和指令都没有设置"
+msgstr "Node has neither handler nor operation"
+
+msgid "等待画面切换"
+msgstr "Waiting for screen change"
+
+msgid "未知状态"
+msgstr "Unknown state"
+
+msgid "对话框标题-汀曼大师"
+msgstr "Dialog title - Tin Master"
+
+msgid "等待对话框加载"
+msgstr "Wait for dialog to load"
+
+msgid "没找到目标咖啡"
+msgstr "Target coffee not found"
+
+msgid "对话框确认"
+msgstr "Dialog confirm"
+
+msgid "不可贪杯确认"
+msgstr "Over-drinking confirmation"
+
+msgid "无需运行"
+msgstr "Nothing to run"
+
+msgid "对话点单"
+msgstr "Talk to order"
+
+msgid "已喝过"
+msgstr "Already had coffee"
+
+msgid "已点单"
+msgstr "Already ordered"
+
+msgid "继续对话"
+msgstr "Continue dialog"
+
+msgid "等待咖啡店加载失败，重传送超限"
+msgstr "Café failed to load, too many re-teleports"
+
+msgid "大世界-勘域"
+msgstr "Open world - Investigation"
+
+msgid "战斗-菜单"
+msgstr "Battle - Menu"
+
+msgid "画面-通用"
+msgstr "Screen - Common"
+
+msgid "今日最大活跃度"
+msgstr "Max engagement today"
+
+msgid "活跃度奖励-确认"
+msgstr "Engagement reward - Confirm"
+
+msgid "活跃度奖励-奖励预览"
+msgstr "Engagement reward - Preview"
+
+msgid "活跃度奖励-4"
+msgstr "Engagement reward - 4"
+
+msgid "日常奖励领取成功"
+msgstr "Daily reward claimed"
+
+msgid "活跃度已满"
+msgstr "Engagement full"
+
+msgid "活跃度未满"
+msgstr "Engagement not full"
+
+msgid "日常奖励已领取或活跃度未满"
+msgstr "Daily reward already claimed or engagement not full"
+
+msgid "未能识别当前画面"
+msgstr "Current screen not recognized"
+
+msgid "按键-普通攻击"
+msgstr "Key - Basic attack"
+
+msgid "大世界"
+msgstr "Open world"
+
+msgid "街区"
+msgstr "Street"
+
+msgid "发现地图"
+msgstr "Map found"
+
+msgid "按钮-退出战斗"
+msgstr "Button - Leave battle"
+
+msgid "按钮-脱离卡死"
+msgstr "Button - Unstuck"
+
+msgid "按钮-脱离卡死-确认"
+msgstr "Button - Confirm unstuck"
+
+msgid "按钮-退出战斗-确认"
+msgstr "Button - Confirm leave battle"
+
+msgid "脱离卡死"
+msgstr "Unstuck"
+
+msgid "对话无选项"
+msgstr "Dialog without options"
+
+msgid "按钮-退出"
+msgstr "Button - Exit"
+
+msgid "大世界-战斗"
+msgstr "Open world - Battle"
+
+msgid "传送到录像店"
+msgstr "Teleport to video store"
+
+msgid "左上角-区域"
+msgstr "Top left - Area"
+
+msgid "咖啡列表"
+msgstr "Coffee list"
+
+msgid "对话框前往"
+msgstr "Dialog go"
+
+msgid "右侧选项区域"
+msgstr "Right options area"
+
+msgid "TAB列表"
+msgstr "Tab list"
+
+msgid "分类列表"
+msgstr "Category list"
+
+msgid "副本列表"
+msgstr "Stage list"
+
+msgid "传送确认"
+msgstr "Confirm teleport"
+
+msgid "前往列表"
+msgstr "Go-to list"
+
+msgid "目标列表-训练"
+msgstr "Target list - Training"
+
+msgid "目标列表-训练-恶名狩猎"
+msgstr "Target list - Training - Notorious Hunt"
+
+msgid "多倍活动存在特征区"
+msgstr "Multiplier event marker"
+
+msgid "多倍活动剩余次数区"
+msgstr "Multiplier event attempts"
+
+msgid "资源栏"
+msgstr "Resource bar"
+
+msgid "以太电池"
+msgstr "Ether battery"
+
+msgid "标题-邮件"
+msgstr "Title - Mail"
+
+msgid "按钮-返回"
+msgstr "Button - Back"
+
+msgid "底部列表"
+msgstr "Bottom list"
+
+msgid "更多功能区域"
+msgstr "More features area"
+
+msgid "兑换码输入框"
+msgstr "Redemption code box"
+
+msgid "兑换码兑换"
+msgstr "Redeem code"
+
+msgid "底部-仓库"
+msgstr "Bottom - Storage"
+
+msgid "底部-邮件"
+msgstr "Bottom - Mail"
+
+msgid "底部-更多"
+msgstr "Bottom - More"
+
+msgid "底部-绳网"
+msgstr "Bottom - Inter-Knot"
+
+msgid "菜单-动态壁纸"
+msgstr "Menu - Live wallpaper"
+
+msgid "信息"
+msgstr "Info"
+
+msgid "星期"
+msgstr "Weekday"
+
+msgid "好感度标题"
+msgstr "Affinity title"
+
+msgid "好感度选项"
+msgstr "Affinity option"
+
+msgid "对话框取消"
+msgstr "Dialog cancel"
+
+msgid "任务追踪"
+msgstr "Quest tracking"
+
+msgid "指令[ %s ]"
+msgstr "Task[ %s ]"
+
+msgid "%s 节点 %s 开始等待 原因=%s"
+msgstr "%s step %s: waiting, reason=%s"
+
+msgid "%s 节点 %s 仍在等待 原因=%s 已等待 %d 轮 耗时=%.1fs"
+msgstr "%s step %s: still waiting, reason=%s, %d rounds, time=%.1fs"
+
+msgid "%s 节点 %s 等待结束 共 %d 轮 耗时=%.1fs 最后原因=%s"
+msgstr "%s step %s: wait over, %d rounds, time=%.1fs, last reason=%s"
+
+msgid "%s 节点 %s 完成 原始结果=%s 最终结果=%s%s 原因=%s 去向=%s 耗时=%.1fs"
+msgstr "%s step %s: done, raw=%s, result=%s%s, reason=%s, next=%s, time=%.1fs"
+
+msgid "（重试耗尽）"
+msgstr " (no retries left)"
+
+msgid "结束"
+msgstr "end"
+
+msgid "%s 执行成功 返回状态 %s"
+msgstr "%s succeeded: %s"
+
+msgid "%s 已停止 返回状态 %s"
+msgstr "%s stopped: %s"
+
+msgid "%s 执行失败 返回状态 %s"
+msgstr "%s failed: %s"
+
+msgid "暂停运行"
+msgstr "Paused"
+
+msgid "未找到"
+msgstr "Not found"
+
+msgid "检测游戏窗口"
+msgstr "Check game window"
