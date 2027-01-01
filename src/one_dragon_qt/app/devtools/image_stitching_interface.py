@@ -251,7 +251,7 @@ class ImageStitchingInterface(VerticalScrollInterface):
                 self._update_button_states()
 
             except Exception as e:
-                QMessageBox.warning(self, '错误', f'加载底图失败: {str(e)}')
+                QMessageBox.warning(self, '错误', gt('加载底图失败: {}').format(str(e)))
 
     def on_load_second_clicked(self):
         """处理加载第二张图按钮点击事件。
@@ -287,7 +287,7 @@ class ImageStitchingInterface(VerticalScrollInterface):
                 self._update_button_states()
 
             except Exception as e:
-                QMessageBox.warning(self, '错误', f'加载第二张图失败: {str(e)}')
+                QMessageBox.warning(self, '错误', gt('加载第二张图失败: {}').format(str(e)))
 
     def on_direction_changed(self, text: str):
         """处理拼接方向改变事件。
@@ -344,8 +344,8 @@ class ImageStitchingInterface(VerticalScrollInterface):
             log.info(f'第二张图新位置: ({self.second_image_x}, {self.second_image_y})')
 
         except Exception as e:
-            QMessageBox.warning(self, '错误', f'自动匹配失败: {str(e)}')
-            log.error(f'自动匹配失败: {str(e)}')
+            QMessageBox.warning(self, '错误', gt('自动匹配失败: {}').format(str(e)))
+            log.error(gt('自动匹配失败: {}').format(str(e)))
 
     def on_apply_x_offset_clicked(self):
         """处理X偏移按钮点击事件。
@@ -425,8 +425,8 @@ class ImageStitchingInterface(VerticalScrollInterface):
             log.info('图像合并完成')
 
         except Exception as e:
-            QMessageBox.warning(self, '错误', f'图像合并失败: {str(e)}')
-            log.error(f'图像合并失败: {str(e)}')
+            QMessageBox.warning(self, '错误', gt('图像合并失败: {}').format(str(e)))
+            log.error(gt('图像合并失败: {}').format(str(e)))
 
     def on_save_clicked(self):
         """处理保存结果按钮点击事件。
@@ -607,7 +607,7 @@ class ImageStitchingInterface(VerticalScrollInterface):
         _, max_val, _, max_loc = cv2.minMaxLoc(result)
 
         if max_val < 0.3:  # 匹配度阈值
-            raise ValueError(f"匹配度过低: {max_val:.3f}")
+            raise ValueError(gt('匹配度过低: {:.3f}').format(max_val))
 
         # 计算偏移量
         offset_x, offset_y = self._calculate_offset_from_match(max_loc)

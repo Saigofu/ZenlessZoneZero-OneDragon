@@ -61,7 +61,7 @@ class PushTestRunner(QThread):
         try:
             ok, msg = self._push_func()
         except Exception as e:
-            ok, msg = False, f'测试推送失败: {e}'
+            ok, msg = False, gt('测试推送失败: {}').format(e)
 
         self.push_done.emit(ok, msg)
 

@@ -121,7 +121,7 @@ class ColorChannelDialog(QDialog):
         row_layout = QVBoxLayout(row_frame)
 
         # 色彩空间标题
-        title_label = QLabel(f"{space_name} 色彩空间")
+        title_label = QLabel(gt('{} 色彩空间').format(space_name))
         title_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
         title_label.setStyleSheet("font-weight: bold; font-size: 14px; margin: 5px;")
         row_layout.addWidget(title_label)

@@ -21,6 +21,7 @@ from zzz_od.application.battle_assistant.auto_battle_config import (
 from zzz_od.application.world_patrol import world_patrol_const
 from zzz_od.application.world_patrol.world_patrol_config import WorldPatrolConfig
 from zzz_od.application.world_patrol.world_patrol_run_record import WorldPatrolRunRecord
+from one_dragon.utils.i18_utils import gt
 
 if TYPE_CHECKING:
     from zzz_od.context.zzz_context import ZContext
@@ -196,7 +197,7 @@ class WorldPatrolSettingInterface(VerticalScrollInterface, GroupIdMixin):
         # finished 满额代表该轮已结束并已计入 completed_rounds，取模避免与整轮重复计数
         partial = (len(self.run_record.finished) % per_round) / per_round if per_round > 0 else 0.0
         progress = min(self.run_record.completed_rounds + partial, total)
-        content = f'当日进度 {progress:.2f}/{total}'
+        content = gt('当日进度 {:.2f}/{}').format(progress, total)
         self.run_record_opt.setContent(content)
 
     def _on_reset_record_clicked(self) -> None:

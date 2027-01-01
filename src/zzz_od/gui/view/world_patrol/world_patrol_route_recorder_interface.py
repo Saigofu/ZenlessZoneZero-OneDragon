@@ -308,7 +308,7 @@ class WorldPatrolRouteRecorderInterface(VerticalScrollInterface):
             # 筛选出传送点图标 (template_id = map_icon_01)
             for icon in self.chosen_large_map.icon_list:
                 if icon.template_id == 'map_icon_01':
-                    display_name = icon.icon_name if icon.icon_name else f'传送点({icon.lm_pos.x}, {icon.lm_pos.y})'
+                    display_name = icon.icon_name if icon.icon_name else gt('传送点({}, {})').format(icon.lm_pos.x, icon.lm_pos.y)
                     tp_list.append(ConfigItem(display_name, icon))
 
         self.tp_combo_box.set_items(tp_list, self.chosen_tp_icon)
@@ -326,7 +326,7 @@ class WorldPatrolRouteRecorderInterface(VerticalScrollInterface):
         if self.chosen_area is not None:
             self.existing_routes = self.world_patrol_service.get_world_patrol_routes_by_area(self.chosen_area)
             for route in self.existing_routes:
-                display_name = f'{route.idx:02d} - {route.tp_name} ({len(route.op_list)}步)'
+                display_name = gt('{:02d} - {} ({}步)').format(route.idx, route.tp_name, len(route.op_list))
                 route_list.append(ConfigItem(display_name, route))
 
         self.route_combo_box.set_items(route_list, None)

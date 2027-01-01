@@ -20,6 +20,7 @@ from one_dragon_qt.overlay.overlay_log_handler import OverlayLogHandler
 from one_dragon_qt.overlay.overlay_uid_window import OverlayUidWindow
 from one_dragon_qt.overlay.overlay_window import OverlayWindow
 from one_dragon_qt.overlay.utils import win32_utils
+from one_dragon.utils.i18_utils import gt
 
 try:
     from one_dragon.yolo.log_utils import log as yolo_log
@@ -695,9 +696,9 @@ class OverlayManager(QObject):
         auto_ctx = self.ctx.auto_battle_context
         for agent_enum in AgentEnum:
             agent_name = agent_enum.value.agent_name
-            recorder = auto_ctx.state_record_service.get_state_recorder(f"前台-{agent_name}")
+            recorder = auto_ctx.state_record_service.get_state_recorder(gt('前台-{}').format(agent_name))
             if recorder is not None and recorder.last_record_time > 0:
-                return f"前台-{agent_name}"
+                return gt('前台-{}').format(agent_name)
         return "战斗状态"
 
     def _collect_auto_battle_items(self) -> list[tuple[str, str, str]]:

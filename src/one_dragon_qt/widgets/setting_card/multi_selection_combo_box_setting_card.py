@@ -251,7 +251,7 @@ class MultiSelectionComboBoxSettingCard(SettingCardBase, AdapterInitMixin):
             # 获取第一个选中项的描述
             desc = selected_items[0].desc
             if len(selected_items) > 1:
-                desc = f"已选 {len(selected_items)} 项"
+                desc = gt('已选 {} 项').format(len(selected_items))
             self.setContent(desc)
         else:
             self.setContent(gt("未选择"))

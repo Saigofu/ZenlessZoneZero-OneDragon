@@ -891,9 +891,7 @@ class DevtoolsTemplateHelperInterface(VerticalScrollInterface, HistoryMixin):
         # 将 RGB 转换为 HSV
         hsv_color = cv2.cvtColor(rgb_color.reshape(1, 1, 3), cv2.COLOR_RGB2HSV)[0, 0]
 
-        message = (f"点击位置: ({x}, {y})\n"
-                   f"RGB: ({rgb_color[0]}, {rgb_color[1]}, {rgb_color[2]})\n"
-                   f"HSV: ({hsv_color[0]}, {hsv_color[1]}, {hsv_color[2]})")
+        message = (gt('点击位置: ({}, {})\nRGB: ({}, {}, {})\nHSV: ({}, {}, {})').format(x, y, rgb_color[0], rgb_color[1], rgb_color[2], hsv_color[0], hsv_color[1], hsv_color[2]))
 
         QMessageBox.information(self, gt("像素颜色信息"), message)
 

@@ -156,7 +156,7 @@ class RouteOperationEditorDialog(QDialog):
         current_row = self.table.currentRow()
         if 0 <= current_row < len(self.current_op_list):
             reply = QMessageBox.question(self, gt('确认删除'), 
-                                       f'确定要删除第{current_row}个操作吗？',
+                                       gt('确定要删除第{}个操作吗？').format(current_row),
                                        QMessageBox.StandardButton.Yes | QMessageBox.StandardButton.No)
             if reply == QMessageBox.StandardButton.Yes:
                 del self.current_op_list[current_row]
@@ -187,14 +187,14 @@ class RouteOperationEditorDialog(QDialog):
         # 验证数据
         for i, op in enumerate(self.current_op_list):
             if len(op.data) < 2:
-                QMessageBox.warning(self, '数据错误', f'第{i}个操作的数据不完整')
+                QMessageBox.warning(self, '数据错误', gt('第{}个操作的数据不完整').format(i))
                 return
             try:
                 # 验证坐标是否为数字
                 float(op.data[0])
                 float(op.data[1])
             except ValueError:
-                QMessageBox.warning(self, '数据错误', f'第{i}个操作的坐标数据必须是数字')
+                QMessageBox.warning(self, '数据错误', gt('第{}个操作的坐标数据必须是数字').format(i))
                 return
         
         self.operations_updated.emit(self.current_op_list)

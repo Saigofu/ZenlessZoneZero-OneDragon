@@ -237,7 +237,7 @@ class ImageMattingInterface(VerticalScrollInterface):
                 self._update_button_states()
                 
             except Exception as e:
-                QMessageBox.warning(self, '错误', f'加载图片失败: {str(e)}')
+                QMessageBox.warning(self, '错误', gt('加载图片失败: {}').format(str(e)))
 
     def _ensure_rgb_format(self, image: np.ndarray) -> np.ndarray:
         """确保图像是RGB格式。
@@ -323,7 +323,7 @@ class ImageMattingInterface(VerticalScrollInterface):
             self._update_button_states()
             
         except Exception as e:
-            QMessageBox.critical(self, '错误', f'颜色过滤失败: {str(e)}')
+            QMessageBox.critical(self, '错误', gt('颜色过滤失败: {}').format(str(e)))
 
     def _parse_rgb_input(self, text: str) -> Optional[Tuple[int, int, int]]:
         """解析RGB输入"""
@@ -393,7 +393,7 @@ class ImageMattingInterface(VerticalScrollInterface):
                 cv2.imwrite(file_path, result_bgr)
                 QMessageBox.information(self, gt('成功'), gt('扣图结果已保存'))
             except Exception as e:
-                QMessageBox.critical(self, '错误', f'保存失败: {str(e)}')
+                QMessageBox.critical(self, '错误', gt('保存失败: {}').format(str(e)))
 
     def _save_mask(self):
         """保存掩码图"""
@@ -419,7 +419,7 @@ class ImageMattingInterface(VerticalScrollInterface):
                 cv2.imwrite(file_path, self.mask_image)
                 QMessageBox.information(self, gt('成功'), gt('掩码图已保存'))
             except Exception as e:
-                QMessageBox.critical(self, '错误', f'保存失败: {str(e)}')
+                QMessageBox.critical(self, '错误', gt('保存失败: {}').format(str(e)))
 
     def _clear_images(self):
         """清空所有图像"""

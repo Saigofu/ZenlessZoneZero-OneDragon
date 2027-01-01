@@ -27,6 +27,7 @@ from zzz_od.application.hollow_zero.lost_void.lost_void_config import (
 from zzz_od.application.hollow_zero.lost_void.lost_void_run_record import (
     LostVoidRunRecord,
 )
+from one_dragon.utils.i18_utils import gt
 
 if TYPE_CHECKING:
     from zzz_od.context.zzz_context import ZContext
@@ -157,7 +158,7 @@ class LostVoidSettingInterface(VerticalScrollInterface, GroupIdMixin):
         elif self.run_record.eval_point_complete:
             content = '已完成刷取业绩 如错误可重置'
         else:
-            content = f'通关次数 本日: {self.run_record.daily_run_times}, 本周: {self.run_record.weekly_run_times}'
+            content = gt('通关次数 本日: {}, 本周: {}').format(self.run_record.daily_run_times, self.run_record.weekly_run_times)
         self.run_record_opt.setContent(content)
         self.weekly_plan_times_opt.setVisible(self.config.extra_task == LostVoidTaskEnum.WEEKLY_PLAN_TIMES.value.value)
 

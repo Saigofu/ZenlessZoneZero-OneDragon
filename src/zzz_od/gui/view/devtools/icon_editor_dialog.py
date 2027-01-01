@@ -227,7 +227,7 @@ class IconEditorDialog(QDialog):
             reply = QMessageBox.question(
                 self,
                 gt('确认删除'),
-                f'确定要删除图标 "{icon.icon_name}" ({icon.template_id}) 吗？\n此操作不可撤销。',
+                gt('确定要删除图标 "{}" ({}) 吗？\n此操作不可撤销。').format(icon.icon_name, icon.template_id),
                 QMessageBox.Yes | QMessageBox.No,
                 QMessageBox.No
             )

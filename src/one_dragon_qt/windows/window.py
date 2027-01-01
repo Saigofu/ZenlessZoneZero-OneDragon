@@ -249,9 +249,9 @@ class PhosTitleBar(SplitTitleBar):
     def set_download_queue_counts(self, active: int, failed: int) -> None:
         """更新标题栏下载队列数量。"""
         if active > 0:
-            self.downloadQueueButton.setText(f"下载 {active}")
+            self.downloadQueueButton.setText(gt('下载 {}').format(active))
         elif failed > 0:
-            self.downloadQueueButton.setText(f"下载 {failed}")
+            self.downloadQueueButton.setText(gt('下载 {}').format(failed))
         else:
             self.downloadQueueButton.setText(gt("下载"))
         self.downloadQueueButton.setProperty("hasError", failed > 0)
@@ -278,7 +278,7 @@ class PhosTitleBar(SplitTitleBar):
         @return:
         """
         self.launcher_version = version
-        self.launcherVersionButton.setText(f"ⓘ 安装器版本 {version}")
+        self.launcherVersionButton.setText(gt('ⓘ 安装器版本 {}').format(version))
         if version:
             self.launcherVersionButton.setVisible(True)
 
@@ -289,7 +289,7 @@ class PhosTitleBar(SplitTitleBar):
         @return:
         """
         self.launcher_version = version
-        self.launcherVersionButton.setText(f"ⓘ 程序版本 {version}")
+        self.launcherVersionButton.setText(gt('ⓘ 程序版本 {}').format(version))
         if version:
             self.launcherVersionButton.setVisible(True)
 

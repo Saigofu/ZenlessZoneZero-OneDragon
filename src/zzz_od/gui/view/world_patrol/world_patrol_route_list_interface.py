@@ -239,7 +239,7 @@ class WorldPatrolRouteListInterface(VerticalScrollInterface):
         self.available_routes = routes
 
         for route in routes:
-            display_text = f"{route.idx:02d}. {route.tp_name} ({len(route.op_list)}步)"
+            display_text = gt('{:02d}. {} ({}步)').format(route.idx, route.tp_name, len(route.op_list))
             item = QListWidgetItem(display_text)
             item.setData(Qt.ItemDataRole.UserRole, route)
             self.source_route_list_widget.addItem(item)

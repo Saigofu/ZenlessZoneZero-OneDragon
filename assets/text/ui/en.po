@@ -5723,3 +5723,264 @@ msgstr "Not found"
 
 msgid "检测游戏窗口"
 msgstr "Check game window"
+
+msgid ""
+"启动一条龙失败，报错信息如下:\n"
+"{}"
+msgstr ""
+"Failed to start One-Dragon, error:\n"
+"{}"
+
+msgid ""
+"启动一条龙失败,报错信息如下:\n"
+"{}\n"
+"\n"
+"是否打开排障文档查看解决方案?"
+msgstr ""
+"Failed to start One-Dragon, error:\n"
+"{}\n"
+"\n"
+"Open the troubleshooting page?"
+
+msgid "当日: {}"
+msgstr "Today: {}"
+
+msgid "通关次数 本日: {}, 本周: {}"
+msgstr "Clears today: {}, this week: {}"
+
+msgid "进入次数 本日: {}"
+msgstr "Entries today: {}"
+
+msgid "{:02d} - {} ({}步)"
+msgstr "{:02d} - {} ({} steps)"
+
+msgid "传送点({}, {})"
+msgstr "Teleport point ({}, {})"
+
+msgid "当日进度 {:.2f}/{}"
+msgstr "Progress today {:.2f}/{}"
+
+msgid "{:02d}. {} ({}步)"
+msgstr "{:02d}. {} ({} steps)"
+
+msgid "确定要删除第{}个操作吗？"
+msgstr "Delete operation number {}?"
+
+msgid "第{}个操作的数据不完整"
+msgstr "Operation {} has incomplete data"
+
+msgid "第{}个操作的坐标数据必须是数字"
+msgstr "Coordinates of operation {} must be numbers"
+
+msgid "{} 项待配置 "
+msgstr "{} items to set up "
+
+msgid ""
+"确定要删除图标 \"{}\" ({}) 吗？\n"
+"此操作不可撤销。"
+msgstr ""
+"Delete icon \"{}\" ({})?\n"
+"This cannot be undone."
+
+msgid "{}; 来源={}; 应用={}; 节点/结果={}; 耗时={}"
+msgstr "{}; source={}; app={}; node/result={}; time={}"
+
+msgid "启动失败,返回码 {}; 日志: {}"
+msgstr "Start failed, exit code {}; log: {}"
+
+msgid "进程已启动 PID={},等待服务就绪; 日志: {}"
+msgstr "Process started PID={}, waiting for service; log: {}"
+
+msgid "MCP server 已停止 PID={}"
+msgstr "MCP server stopped PID={}"
+
+msgid "状态读取失败: {}"
+msgstr "Failed to read status: {}"
+
+msgid "{}; PID={}; 日志: {}"
+msgstr "{}; PID={}; log: {}"
+
+msgid "停止失败: {}"
+msgstr "Failed to stop: {}"
+
+msgid "开始执行: {}"
+msgstr "Running: {}"
+
+msgid "服务消息: {}"
+msgstr "Service message: {}"
+
+msgid "当前运行状态: {}"
+msgstr "Current run status: {}"
+
+msgid "已复制: {}"
+msgstr "Copied: {}"
+
+msgid "已复制 MCP 地址: {}"
+msgstr "MCP address copied: {}"
+
+msgid "端口 {} 有响应,但不是 zzz_od MCP 服务"
+msgstr "Port {} responds, but it is not the zzz_od MCP service"
+
+msgid "未启动: {}"
+msgstr "Not started: {}"
+
+msgid "探测失败: {}"
+msgstr "Probe failed: {}"
+
+msgid "已启动: {}"
+msgstr "Started: {}"
+
+msgid "发现 MCP server 进程 PID={},但 /health 暂不可用"
+msgstr "Found MCP server process PID={}, but /health is not available yet"
+
+msgid "读取 MCP 日志失败: {}"
+msgstr "Failed to read MCP log: {}"
+
+msgid "未知操作: {}"
+msgstr "Unknown action: {}"
+
+msgid "前台-{}"
+msgstr "Foreground-{}"
+
+msgid "{}模型"
+msgstr "{} model"
+
+msgid "磁盘空间不足: 需要 {:.2f}GB, 可用 {:.2f}GB"
+msgstr "Not enough disk space: need {:.2f}GB, available {:.2f}GB"
+
+msgid "读取安装清单失败: {}"
+msgstr "Failed to read install manifest: {}"
+
+msgid "解包资源失败: {}"
+msgstr "Failed to unpack resources: {}"
+
+msgid "复制文件失败，跳过: {} err={}"
+msgstr "Failed to copy file, skipped: {} err={}"
+
+msgid "文件大小校验失败，跳过: {}"
+msgstr "File size check failed, skipped: {}"
+
+msgid "文件哈希校验失败，跳过: {}"
+msgstr "File hash check failed, skipped: {}"
+
+msgid "搬运清单文件失败: {}"
+msgstr "Failed to move manifest file: {}"
+
+msgid "ⓘ 安装器版本 {}"
+msgstr "ⓘ Installer version {}"
+
+msgid "ⓘ 程序版本 {}"
+msgstr "ⓘ Program version {}"
+
+msgid "下载 {}"
+msgstr "Download {}"
+
+msgid "{} 色彩空间"
+msgstr "{} color space"
+
+msgid "验证码 {}，请用手机 QQ 私聊机器人发送"
+msgstr "Code {}, send it to the bot in a private QQ chat"
+
+msgid "验证码 {}，请把机器人拉进群或在群里 @机器人 发送"
+msgstr "Code {}, add the bot to a group or @ it in the group and send it"
+
+msgid "绑定成功，已自动填入{} OpenID"
+msgstr "Linked, OpenID of {} filled in"
+
+msgid "绑定失败：{}"
+msgstr "Linking failed: {}"
+
+msgid "已选 {} 项"
+msgstr "{} selected"
+
+msgid "测试推送失败: {}"
+msgstr "Test push failed: {}"
+
+msgid "已选择最快的Pip源：{}（{}ms）"
+msgstr "Fastest pip source selected: {} ({}ms)"
+
+msgid "测速：{}"
+msgstr "Speed test: {}"
+
+msgid "耗时 {}ms"
+msgstr "Took {}ms"
+
+msgid "• {} (无法读取信息)"
+msgstr "• {} (cannot read info)"
+
+msgid ""
+"\n"
+"HSV中心: {}"
+msgstr ""
+"\n"
+"HSV center: {}"
+
+msgid ""
+"\n"
+"HSV差值: {}"
+msgstr ""
+"\n"
+"HSV range: {}"
+
+msgid "您确定要删除流水线"
+msgstr "Are you sure you want to delete pipeline"
+
+msgid "此操作无法撤销。"
+msgstr "This cannot be undone."
+
+msgid "流水线"
+msgstr "Pipeline"
+
+msgid "性能分析"
+msgstr "Performance"
+
+msgid "总耗时"
+msgstr "Total time"
+
+msgid "流水线已重命名为"
+msgstr "Pipeline renamed to"
+
+msgid "流水线已另存为"
+msgstr "Pipeline saved as"
+
+msgid ""
+"点击位置: ({}, {})\n"
+"RGB: ({}, {}, {})\n"
+"HSV: ({}, {}, {})"
+msgstr ""
+"Click position: ({}, {})\n"
+"RGB: ({}, {}, {})\n"
+"HSV: ({}, {}, {})"
+
+msgid "需要 [[r,g,b],[r,g,b]]，实际: {}"
+msgstr "Expected [[r,g,b],[r,g,b]], got: {}"
+
+msgid "未知区域类型: {}"
+msgstr "Unknown area type: {}"
+
+msgid "需要 4 个坐标值，实际: {} 个"
+msgstr "Expected 4 coordinates, got: {}"
+
+msgid "颜色过滤失败: {}"
+msgstr "Color filter failed: {}"
+
+msgid "加载图片失败: {}"
+msgstr "Failed to load image: {}"
+
+msgid "保存失败: {}"
+msgstr "Failed to save: {}"
+
+msgid "匹配度过低: {:.3f}"
+msgstr "Match score too low: {:.3f}"
+
+msgid "自动匹配失败: {}"
+msgstr "Auto match failed: {}"
+
+msgid "图像合并失败: {}"
+msgstr "Failed to merge images: {}"
+
+msgid "加载底图失败: {}"
+msgstr "Failed to load base image: {}"
+
+msgid "加载第二张图失败: {}"
+msgstr "Failed to load second image: {}"
