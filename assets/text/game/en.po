@@ -344,7 +344,7 @@ msgid "昨日账本"
 msgstr "Yesterday's Account"
 
 msgid "经营状况"
-msgstr "Business Performance"
+msgstr "Performance"
 
 msgid "上架筛选"
 msgstr "Filter"
@@ -359,7 +359,7 @@ msgid "开始营业"
 msgstr "Open"
 
 msgid "推荐上架"
-msgstr "Recommended Tapes"
+msgstr "Recommended"
 
 msgid "纪实"
 msgstr "Documentary"
