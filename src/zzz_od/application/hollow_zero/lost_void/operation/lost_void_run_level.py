@@ -582,7 +582,9 @@ class LostVoidRunLevel(ZOperation):
 
                 if current_interact_target is not None:
                     target_key = self.get_interact_target_key(current_interact_target)
-                    if self.region_type != LostVoidRegionType.ENTRY and target_key in self.interacted_target_key_list:
+                    # 下层入口不算重复对象: 商店等交互时可能读到背景里的入口名称而误记为已交互
+                    if (self.region_type != LostVoidRegionType.ENTRY and not current_interact_target.is_entry
+                            and target_key in self.interacted_target_key_list):
                         log.info('当前层已交互过 %s，本次不再交互，先离开当前对象', target_key)
                         # 反复走回已交互对象 说明卡在其附近 计入卡住次数让后续脱困策略升级
                         self.stuck_state.stuck_times += 1
