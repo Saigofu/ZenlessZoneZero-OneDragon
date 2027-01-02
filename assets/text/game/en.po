@@ -339,3 +339,84 @@ msgstr "Start"
 
 msgid "预览"
 msgstr "Preview"
+
+msgid "昨日账本"
+msgstr "Yesterday's Account"
+
+msgid "经营状况"
+msgstr "Business Performance"
+
+msgid "上架筛选"
+msgstr "Filter"
+
+msgid "上架"
+msgstr "Add"
+
+msgid "选择宣传员"
+msgstr "Select Promoter"
+
+msgid "开始营业"
+msgstr "Open"
+
+msgid "推荐上架"
+msgstr "Recommended Tapes"
+
+msgid "纪实"
+msgstr "Documentary"
+
+msgid "怀旧"
+msgstr "Nostalgia"
+
+msgid "冒险"
+msgstr "Adventure"
+
+msgid "幻想"
+msgstr "Fantasy"
+
+msgid "喜剧"
+msgstr "Comedy"
+
+msgid "动作"
+msgstr "Action"
+
+msgid "惊悚"
+msgstr "Thriller"
+
+msgid "悬疑"
+msgstr "Suspense"
+
+msgid "访谈"
+msgstr "Interview"
+
+msgid "都市"
+msgstr "Urban"
+
+msgid "时尚"
+msgstr "Trendy"
+
+msgid "灾难"
+msgstr "Disaster"
+
+msgid "悲剧"
+msgstr "Tragedy"
+
+msgid "亲情"
+msgstr "Family"
+
+msgid "广告"
+msgstr "Advertisement"
+
+msgid "爱情"
+msgstr "Romance"
+
+msgid "柜台"
+msgstr "Counter"
+
+msgid "房间"
+msgstr "Room"
+
+msgid "车库"
+msgstr "Parking Lot"
+
+msgid "影像档案架"
+msgstr "Video Archive"

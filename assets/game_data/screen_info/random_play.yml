@@ -7,9 +7,9 @@ area_list:
   id_mark: false
   pc_rect:
   - 528
-  - 224
-  - 679
-  - 273
+  - 220
+  - 940
+  - 278
   text: 昨日账本
   lcs_percent: 0.5
   template_sub_dir: ''
