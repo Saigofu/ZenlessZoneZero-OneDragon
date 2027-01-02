@@ -223,6 +223,10 @@ class LostVoidMoveByDet(ZOperation):
         if not in_world:
             return self.handle_not_in_world(self.last_screenshot)
 
+        # 寻路途中被敌人攻击时立刻转入战斗 不等走到目标或丢失目标
+        if self.ctx.lost_void.check_battle_encounter(self.last_screenshot, self.last_screenshot_time):
+            return self.round_success(LostVoidMoveByDet.STATUS_IN_BATTLE)
+
         frame_result = self.ctx.lost_void.detect_to_go(self.last_screenshot, screenshot_time=self.last_screenshot_time,
                                                        ignore_list=self.ignore_entry_list)
         log.info('寻路节点[%s] 当前目标=%s 检测结果=%s',
@@ -272,6 +276,10 @@ class LostVoidMoveByDet(ZOperation):
     @node_from(from_name='移动前转向', status='开始移动')
     @operation_node(name='移动')
     def move_towards(self) -> OperationRoundResult:
+        if self.ctx.lost_void.check_battle_encounter(self.last_screenshot, self.last_screenshot_time):
+            self.ctx.controller.stop_moving_forward()
+            return self.round_success(LostVoidMoveByDet.STATUS_IN_BATTLE)
+
         frame_result: DetectFrameResult = self.ctx.lost_void.detect_to_go(
             self.last_screenshot, screenshot_time=self.last_screenshot_time,
             ignore_list=self.ignore_entry_list)
