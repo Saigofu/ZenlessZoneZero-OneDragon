@@ -4128,6 +4128,18 @@
       "states": "[自定义-终结技被强制释放, 0, 1]"
     - "operations":
       - "op_name": "设置状态"
+        "seconds": 1
+        "state": "自定义-动作不打断"
+      - "op_name": "按键-移动-左-按下"
+      - "op_name": "按键-闪避"
+        "post_delay": 0.2
+      - "op_name": "按键-移动-左-松开"
+      - "op_name": "按键-普通攻击"
+        "post_delay": 0.1
+        "repeat": 10
+      "states": "[自定义-红光闪避, 0, 1]"
+    - "operations":
+      - "op_name": "设置状态"
         "state": "自定义-耀嘉音-尝试释放终结技"
       - "op_name": "设置状态"
         "state": "自定义-耀嘉音-唱歌"
@@ -4699,6 +4711,18 @@
         "post_delay": 0.1
         "repeat": 10
       "states": "[自定义-黄光切人, 0, 0.5]"
+    - "operations":
+      - "op_name": "设置状态"
+        "seconds": 1
+        "state": "自定义-动作不打断"
+      - "op_name": "按键-移动-左-按下"
+      - "op_name": "按键-闪避"
+        "post_delay": 0.2
+      - "op_name": "按键-移动-左-松开"
+      - "op_name": "按键-普通攻击"
+        "post_delay": 0.1
+        "repeat": 10
+      "states": "[自定义-红光闪避, 0, 1]"
     - "operations":
       - "op_name": "设置状态"
         "seconds_add": -1
@@ -9429,6 +9453,18 @@
       - "op_name": "等待秒数"
         "seconds": 1
       "states": "[自定义-终结技被强制释放, 0, 1]"
+    - "operations":
+      - "op_name": "设置状态"
+        "seconds": 1
+        "state": "自定义-动作不打断"
+      - "op_name": "按键-移动-左-按下"
+      - "op_name": "按键-闪避"
+        "post_delay": 0.2
+      - "op_name": "按键-移动-左-松开"
+      - "op_name": "按键-普通攻击"
+        "post_delay": 0.1
+        "repeat": 10
+      "states": "[自定义-红光闪避, 0, 1]"
     - "debug_name": "有终结技就放"
       "operations":
       - "op_name": "设置状态"
@@ -10874,6 +10910,18 @@
       - "op_name": "等待秒数"
         "seconds": 0.5
       "states": "[自定义-黄光切人, 0, 1]"
+    - "operations":
+      - "op_name": "设置状态"
+        "seconds": 1
+        "state": "自定义-动作不打断"
+      - "op_name": "按键-移动-左-按下"
+      - "op_name": "按键-闪避"
+        "post_delay": 0.2
+      - "op_name": "按键-移动-左-松开"
+      - "op_name": "按键-普通攻击"
+        "post_delay": 0.1
+        "repeat": 10
+      "states": "[自定义-红光闪避, 0, 1]"
     - "operations":
       - "op_name": "设置状态"
         "seconds_add": -1
@@ -14827,6 +14875,18 @@
       "states": "[自定义-终结技被强制释放, 0, 1]"
     - "operations":
       - "op_name": "设置状态"
+        "seconds": 1
+        "state": "自定义-动作不打断"
+      - "op_name": "按键-移动-左-按下"
+      - "op_name": "按键-闪避"
+        "post_delay": 0.2
+      - "op_name": "按键-移动-左-松开"
+      - "op_name": "按键-普通攻击"
+        "post_delay": 0.1
+        "repeat": 10
+      "states": "[自定义-红光闪避, 0, 1]"
+    - "operations":
+      - "op_name": "设置状态"
         "state": "自定义-耀嘉音-尝试释放终结技"
       - "op_name": "设置状态"
         "state": "自定义-耀嘉音-唱歌"
@@ -15398,6 +15458,18 @@
         "post_delay": 0.1
         "repeat": 10
       "states": "[自定义-黄光切人, 0, 0.5]"
+    - "operations":
+      - "op_name": "设置状态"
+        "seconds": 1
+        "state": "自定义-动作不打断"
+      - "op_name": "按键-移动-左-按下"
+      - "op_name": "按键-闪避"
+        "post_delay": 0.2
+      - "op_name": "按键-移动-左-松开"
+      - "op_name": "按键-普通攻击"
+        "post_delay": 0.1
+        "repeat": 10
+      "states": "[自定义-红光闪避, 0, 1]"
     - "operations":
       - "op_name": "设置状态"
         "seconds_add": -1
@@ -20128,6 +20200,18 @@
       - "op_name": "等待秒数"
         "seconds": 1
       "states": "[自定义-终结技被强制释放, 0, 1]"
+    - "operations":
+      - "op_name": "设置状态"
+        "seconds": 1
+        "state": "自定义-动作不打断"
+      - "op_name": "按键-移动-左-按下"
+      - "op_name": "按键-闪避"
+        "post_delay": 0.2
+      - "op_name": "按键-移动-左-松开"
+      - "op_name": "按键-普通攻击"
+        "post_delay": 0.1
+        "repeat": 10
+      "states": "[自定义-红光闪避, 0, 1]"
     - "debug_name": "有终结技就放"
       "operations":
       - "op_name": "设置状态"
@@ -21573,6 +21657,18 @@
       - "op_name": "等待秒数"
         "seconds": 0.5
       "states": "[自定义-黄光切人, 0, 1]"
+    - "operations":
+      - "op_name": "设置状态"
+        "seconds": 1
+        "state": "自定义-动作不打断"
+      - "op_name": "按键-移动-左-按下"
+      - "op_name": "按键-闪避"
+        "post_delay": 0.2
+      - "op_name": "按键-移动-左-松开"
+      - "op_name": "按键-普通攻击"
+        "post_delay": 0.1
+        "repeat": 10
+      "states": "[自定义-红光闪避, 0, 1]"
     - "operations":
       - "op_name": "设置状态"
         "seconds_add": -1
