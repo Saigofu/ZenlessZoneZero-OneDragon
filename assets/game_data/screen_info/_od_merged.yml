@@ -5076,9 +5076,9 @@
     area_type: text
     pc_rect:
     - 528
-    - 224
-    - 679
-    - 273
+    - 220
+    - 940
+    - 278
     text: 昨日账本
     lcs_percent: 0.5
   - area_name: 按钮-关闭
