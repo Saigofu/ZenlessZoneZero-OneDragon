@@ -19,10 +19,15 @@ scenes:
   - triggers: ["闪避识别-红光", "闪避识别-声音"]
     interval: 0.5
     handlers:
-      - states: ""
-        sub_handlers:
-          # 一般情况下里面都是直接设置红光闪避状态，不要在里面写闪A动作，因为同一个触发器无法打断本触发器，可能导致闪A中无法闪A
-          - state_template: "闪A模板-全角色"
+      # 红光无法格挡 直接闪避反击 闪A模板只会记录状态 本配置的主循环不会处理
+      - states: "[闪避识别-红光] | [闪避识别-声音]"
+        operations:
+          - op_name: "按键-闪避"
+            data: []
+          - op_name: "等待秒数"
+            data: ["0.2"]
+          - op_name: "按键-普通攻击"
+            data: []
   - triggers: []
     priority: 9
     interval: 0.02
