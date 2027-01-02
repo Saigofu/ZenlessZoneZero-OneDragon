@@ -2119,7 +2119,7 @@ msgid "选择已有"
 msgstr "Choose existing"
 
 msgid "异常"
-msgstr "Error"
+msgstr "Anomaly"
 
 msgid "请选择..."
 msgstr "Please select..."
@@ -6074,3 +6074,66 @@ msgstr "All-out Charge strategy"
 
 msgid "呼朋引伴战略"
 msgstr "Call for Friends strategy"
+
+msgid "强攻"
+msgstr "Attack"
+
+msgid "击破"
+msgstr "Stun"
+
+msgid "支援"
+msgstr "Support"
+
+msgid "防护"
+msgstr "Defense"
+
+msgid "命破"
+msgstr "Rupture"
+
+msgid "锋御"
+msgstr "Armorer"
+
+msgid "默认的寻路方式"
+msgstr "Default pathfinding"
+
+msgid "只走BOSS"
+msgstr "Boss only"
+
+msgid "自定义-01"
+msgstr "Custom-01"
+
+msgid "巨厦遗骸-内部"
+msgstr "Skyscraper Ruins - Interior"
+
+msgid "巨厦遗骸-核心"
+msgstr "Skyscraper Ruins - Core"
+
+msgid "巨厦遗骸-腹地"
+msgstr "Skyscraper Ruins - Heartland"
+
+msgid "施工废墟-内部"
+msgstr "Construction Ruins - Interior"
+
+msgid "施工废墟-前线"
+msgstr "Construction Ruins - Frontline"
+
+msgid "施工废墟-核心"
+msgstr "Construction Ruins - Core"
+
+msgid "施工废墟-腹地"
+msgstr "Construction Ruins - Heartland"
+
+msgid "旧都列车-内部"
+msgstr "Old Capital Metro - Interior"
+
+msgid "旧都列车-前线"
+msgstr "Old Capital Metro - Frontline"
+
+msgid "旧都列车-外围"
+msgstr "Old Capital Metro - Edge"
+
+msgid "旧都列车-核心"
+msgstr "Old Capital Metro - Core"
+
+msgid "旧都列车-腹地"
+msgstr "Old Capital Metro - Heartland"

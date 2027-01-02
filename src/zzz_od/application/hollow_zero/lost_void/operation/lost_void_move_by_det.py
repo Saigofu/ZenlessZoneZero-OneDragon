@@ -754,7 +754,13 @@ class LostVoidMoveByDet(ZOperation):
 
         self.ctx.controller.turn_by_distance(-200)
         # 识别不到目标的时候 判断是否在战斗 转动等待的时候持续识别 否则0.5秒才识别一次间隔太久 很难识别到黄光
-        in_battle = self.ctx.lost_void.check_battle_encounter_in_period(0.5)
+        # 战斗层里敌人可能已经在攻击 多检测一会 避免挨打时还在继续找路
+        combat_floor = self.current_region in [
+            LostVoidRegionType.COMBAT_RESONIUM,
+            LostVoidRegionType.COMBAT_GEAR,
+            LostVoidRegionType.COMBAT_COIN,
+        ]
+        in_battle = self.ctx.lost_void.check_battle_encounter_in_period(1.5 if combat_floor else 0.5)
         if in_battle:
             return self.round_success(LostVoidMoveByDet.STATUS_IN_BATTLE)
 
