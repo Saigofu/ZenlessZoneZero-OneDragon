@@ -10,9 +10,10 @@ from one_dragon.base.matcher.match_result import MatchResult
 from one_dragon.base.screen.screen_area import ScreenArea
 from one_dragon.base.screen.screen_info import ScreenInfo
 from one_dragon.utils import cv2_utils, str_utils
-from one_dragon.utils.i18_utils import gt
+from one_dragon.utils.i18_utils import gt, is_english_game
 
 if TYPE_CHECKING:
+    from one_dragon.base.matcher.ocr.ocr_match_result import OcrMatchResult
     from one_dragon.base.operation.one_dragon_context import OneDragonContext
 
 
@@ -77,6 +78,28 @@ def find_area_binary(
     """
     area: ScreenArea = ctx.screen_loader.get_area(screen_name, area_name)
     return find_area_in_screen_binary(ctx, screen, area, binary_threshold, crop_first)
+
+
+def _find_text_result(ocr_result_list: list[OcrMatchResult], area: ScreenArea) -> OcrMatchResult | None:
+    """
+    在区域的 OCR 结果中查找目标文本
+
+    英文按钮常被识别为多个单词或分成两行，单个结果达不到匹配阈值时再拼接匹配。
+    拼接长度限制在目标的1.5倍内，避免长文本中凑出子序列造成误判。
+    """
+    target = gt(area.text, 'game')
+    for ocr_result in ocr_result_list:
+        if str_utils.find_by_lcs(target, ocr_result.data, percent=area.lcs_percent):
+            return ocr_result
+
+    if not is_english_game() or len(ocr_result_list) < 2:
+        return None
+    joined = ''.join(i.data for i in ocr_result_list).replace(' ', '')
+    if len(joined) > len(target.replace(' ', '')) * 1.5:
+        return None
+    if str_utils.find_by_lcs(target, joined, percent=area.lcs_percent):
+        return ocr_result_list[0]
+    return None
 
 
 def find_area_in_screen_binary(
@@ -169,10 +192,7 @@ def find_area_in_screen(
             crop_first=crop_first,
         )
 
-        for ocr_result in ocr_result_list:
-            if str_utils.find_by_lcs(gt(area.text, 'game'), ocr_result.data, percent=area.lcs_percent):
-                find = True
-                break
+        find = _find_text_result(ocr_result_list, area) is not None
     elif area.is_template_area:
         rect = area.rect
 
@@ -264,14 +284,12 @@ def find_and_click_area(
             crop_first=crop_first,
         )
 
-        for ocr_result in ocr_result_list:
-            if str_utils.find_by_lcs(gt(area.text, 'game'), ocr_result.data, percent=area.lcs_percent):
-                if ctx.controller.click(ocr_result.center, pc_alt=area.pc_alt, gamepad_key=area.gamepad_key):
-                    return OcrClickResultEnum.OCR_CLICK_SUCCESS
-                else:
-                    return OcrClickResultEnum.OCR_CLICK_FAIL
-
-        return OcrClickResultEnum.OCR_CLICK_NOT_FOUND
+        ocr_result = _find_text_result(ocr_result_list, area)
+        if ocr_result is None:
+            return OcrClickResultEnum.OCR_CLICK_NOT_FOUND
+        if ctx.controller.click(ocr_result.center, pc_alt=area.pc_alt, gamepad_key=area.gamepad_key):
+            return OcrClickResultEnum.OCR_CLICK_SUCCESS
+        return OcrClickResultEnum.OCR_CLICK_FAIL
     elif area.is_template_area:
         rect = area.rect
 
