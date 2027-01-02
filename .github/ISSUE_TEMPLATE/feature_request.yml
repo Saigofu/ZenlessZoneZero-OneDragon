@@ -1,0 +1,16 @@
+name: Suggestion
+description: Ask for a feature or a better translation
+labels: ["enhancement"]
+body:
+  - type: textarea
+    attributes:
+      label: What would you like?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Why is it useful?
+  - type: textarea
+    attributes:
+      label: Screenshots
+      description: For translation suggestions, show where the text appears. Hide your UID and player name.
