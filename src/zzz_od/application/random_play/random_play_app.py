@@ -133,6 +133,10 @@ class RandomPlayApp(ZApplication):
         if result.is_success:
             return self.round_success(wait=1)
 
+        # 进不了经营画面时日志里没有画面内容，记一次整屏文字用于定位
+        if self.node_retry_times == 5:
+            texts = list(self.ctx.ocr.run_ocr(self.last_screenshot).keys())
+            log.info(f'Business screen not found, text on screen: {texts}')
         return self.round_retry(status='等待经营画面', wait=1)
 
     @node_from(from_name='等待经营画面加载')
