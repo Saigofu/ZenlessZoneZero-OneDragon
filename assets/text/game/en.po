@@ -420,3 +420,6 @@ msgstr "Parking Lot"
 
 msgid "影像档案架"
 msgstr "Video Archive"
+
+msgid "正在营业"
+msgstr "Currently Open"
