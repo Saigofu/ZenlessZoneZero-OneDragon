@@ -24,7 +24,7 @@ area_list:
   - 36
   - 1810
   - 82
-  text: 奖励预览
+  text: 预览
   lcs_percent: 0.5
   template_sub_dir: ''
   template_id: ''
@@ -50,7 +50,7 @@ area_list:
   pc_rect:
   - 874
   - 902
-  - 990
+  - 1080
   - 972
   text: ''
   lcs_percent: 0.5

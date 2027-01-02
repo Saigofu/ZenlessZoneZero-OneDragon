@@ -31,7 +31,8 @@ class LostVoidLottery(ZOperation):
 
         is_valid = False
         for ocr_result in ocr_result_map:
-            digit = str_utils.get_positive_digits(ocr_result, err=0)
+            # 「1/1」只看斜杠前的剩余次数 否则「0/1」会被读成 1
+            digit = str_utils.get_positive_digits(ocr_result.split('/')[0], err=0)
             if digit is not None and digit > 0:
                 is_valid = True
                 break

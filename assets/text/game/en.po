@@ -333,3 +333,9 @@ msgstr "Combat - Crisis on the Road"
 
 msgid "已选择"
 msgstr "Selected"
+
+msgid "开始"
+msgstr "Start"
+
+msgid "预览"
+msgstr "Preview"

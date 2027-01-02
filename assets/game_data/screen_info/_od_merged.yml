@@ -4023,7 +4023,7 @@
     - 36
     - 1810
     - 82
-    text: 奖励预览
+    text: 预览
     lcs_percent: 0.5
   - area_name: 按钮-开始
     area_type: text
@@ -4039,7 +4039,7 @@
     pc_rect:
     - 874
     - 902
-    - 990
+    - 1080
     - 972
   - area_name: 按钮-获取确定
     area_type: text

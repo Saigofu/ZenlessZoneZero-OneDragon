@@ -60,6 +60,11 @@ from zzz_od.operation.challenge_mission.exit_in_battle import ExitInBattle
 from zzz_od.operation.challenge_mission.restart_in_battle import RestartInBattle
 from zzz_od.operation.zzz_operation import ZOperation
 
+# 邦布气泡以叫声开头 后面是括号内的翻译 如「Na nu! (...」「Ehn-ne! (...」
+_BANGBOO_SPEECH = re.compile(
+    r'nah\s*[-~]|^\W{0,2}(?:ehn|en|na|nu|ne)(?:[-\s](?:nah|na|nu|ne))*\s*[~!?.]+\s*\(',
+    re.IGNORECASE,
+)
 
 class LostVoidRunLevel(ZOperation):
     STATUS_NEXT_LEVEL: ClassVar[str] = '进入下层'
@@ -794,7 +799,7 @@ class LostVoidRunLevel(ZOperation):
             int | None: 气泡中心的横坐标 没有气泡时为 None
         """
         for text, mrl in self.ctx.ocr.run_ocr(screen).items():
-            if mrl.max is not None and re.search(r'nah\s*[-~]', text, re.IGNORECASE):
+            if mrl.max is not None and _BANGBOO_SPEECH.search(text):
                 return mrl.max.center.x
         return None
 
