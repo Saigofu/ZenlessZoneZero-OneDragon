@@ -709,6 +709,8 @@ class OneDragonContext(ContextEventBus, OneDragonEnvContext):
         App关闭后进行的操作 关闭一切可能资源操作
         @return:
         """
+        # 停止运行会下发事件，必须早于事件总线线程池关闭
+        self.run_context.after_app_shutdown()
         self._stop_btn_listener()
         if self.controller is not None:
             self.controller.cleanup_after_app_shutdown()
@@ -729,6 +731,5 @@ class OneDragonContext(ContextEventBus, OneDragonEnvContext):
         gpu_executor.shutdown(wait=False)
         from one_dragon.base.operation.application_base import Application
         Application.after_app_shutdown()
-        self.run_context.after_app_shutdown()
         self.push_service.after_app_shutdown()
         self.debug_trace_bus.clear()
