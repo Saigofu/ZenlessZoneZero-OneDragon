@@ -6,6 +6,7 @@ from PySide6.QtWidgets import QHBoxLayout, QVBoxLayout, QWidget
 from qfluentwidgets import FluentIcon
 
 from one_dragon.base.config.config_item import ConfigItem
+from one_dragon.utils.i18_utils import gt
 from one_dragon.utils.log_utils import log
 from one_dragon_qt.services.app_setting.app_setting_provider import GroupIdMixin
 from one_dragon_qt.utils.config_utils import get_prop_adapter
@@ -168,7 +169,7 @@ class WitheredDomainSettingInterface(VerticalScrollInterface, GroupIdMixin):
             content = '已完成刷取业绩 如错误可重置'
         else:
             content = f'通关次数 本日: {self.run_record.daily_run_times}, 本周: {self.run_record.weekly_run_times}'
-        self.run_record_opt.setContent(content)
+        self.run_record_opt.setContent(gt(content))
 
     def _update_mission_options(self) -> None:
         self.mission_opt.blockSignals(True)

@@ -160,7 +160,7 @@ class LostVoidSettingInterface(VerticalScrollInterface, GroupIdMixin):
             content = '已完成刷取业绩 如错误可重置'
         else:
             content = gt('通关次数 本日: {}, 本周: {}').format(self.run_record.daily_run_times, self.run_record.weekly_run_times)
-        self.run_record_opt.setContent(content)
+        self.run_record_opt.setContent(gt(content))
         self.weekly_plan_times_opt.setVisible(self.config.extra_task == LostVoidTaskEnum.WEEKLY_PLAN_TIMES.value.value)
 
     def _update_mission_options(self) -> None:

@@ -330,3 +330,6 @@ msgstr "Restart"
 
 msgid "战斗-道中危机"
 msgstr "Combat - Crisis on the Road"
+
+msgid "已选择"
+msgstr "Selected"

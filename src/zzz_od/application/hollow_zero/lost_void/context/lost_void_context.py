@@ -6,6 +6,8 @@ import time
 from cv2.typing import MatLike
 
 from one_dragon.base.config.yaml_operator import YamlOperator
+from one_dragon.base.geometry.rectangle import Rect
+from one_dragon.base.matcher.match_result import MatchResult
 from one_dragon.base.operation.application import application_const
 from one_dragon.base.screen import screen_utils
 from one_dragon.base.screen.screen_utils import FindAreaResultEnum
@@ -414,8 +416,11 @@ class LostVoidContext:
                     )
 
         # 标题标识（已选择/NEW/齿轮硬币不足）仍按全图OCR做空间关联
-        ocr_result_map = self.ctx.ocr.run_ocr(screen)
-        for ocr_result, mrl in ocr_result_map.items():
+        title_list = [(text, mr) for text, mrl in self.ctx.ocr.run_ocr(screen).items() for mr in mrl]
+        if screen_name == '迷失之地-通用选择' and str_utils.is_english_game():
+            title_list += self._ocr_card_badges(screen, screen_name)
+        # 同一文本可能出现在多张卡上(如两个 NEW!) 需逐个处理
+        for ocr_result, title_mr in title_list:
             title_idx: int = str_utils.find_best_match_by_difflib(ocr_result, title_word_list)
             if title_idx is None or title_idx < 0:
                 continue
@@ -423,14 +428,14 @@ class LostVoidContext:
             closest_artifact_pos: LostVoidArtifactPos | None = None
             for artifact_pos in artifact_pos_list:
                 # 标题需要在藏品的上方
-                if not mrl.max.rect.y2 < artifact_pos.rect.y1:
+                if not title_mr.rect.y2 < artifact_pos.rect.y1:
                     continue
 
                 if closest_artifact_pos is None:
                     closest_artifact_pos = artifact_pos
                     continue
-                old_dis = abs(mrl.max.center.x - closest_artifact_pos.rect.center.x)
-                new_dis = abs(mrl.max.center.x - artifact_pos.rect.center.x)
+                old_dis = abs(title_mr.center.x - closest_artifact_pos.rect.center.x)
+                new_dis = abs(title_mr.center.x - artifact_pos.rect.center.x)
                 if new_dis < old_dis:
                     closest_artifact_pos = artifact_pos
 
@@ -456,6 +461,23 @@ class LostVoidContext:
         log.info(f'当前识别藏品 主选={primary_cnt} 次选={secondary_cnt} {display_text}')
 
         return artifact_pos_list
+
+    def _ocr_card_badges(self, screen: MatLike, screen_name: str) -> list[tuple[str, MatchResult]]:
+        """
+        单独识别卡牌上方的标识条 整屏识别时英文「NEW!」容易漏掉
+
+        Args:
+            screen: 游戏画面 RGB
+            screen_name: 当前界面名称
+
+        Returns:
+            list[tuple[str, MatchResult]]: 识别文本与全屏坐标下的位置
+        """
+        name_area = self.ctx.screen_loader.get_area(screen_name, '区域-藏品名称')
+        # 1080p 下卡牌标识位于名称区域上方约 150 像素处
+        rect = Rect(name_area.rect.x1, name_area.rect.y1 - 175, name_area.rect.x2, name_area.rect.y1 - 125)
+        result_map = self.ctx.ocr_service.get_ocr_result_map(image=screen, rect=rect, crop_first=True)
+        return [(text, mr) for text, mrl in result_map.items() for mr in mrl]
 
     def _build_artifact_candidates_from_name_ocr(
         self,
@@ -560,7 +582,7 @@ class LostVoidContext:
         # 卡牌界面常见主标题样式：`「xxx」yyy`
         # 该结构应视为主选名称，而不是无详情说明文本。
         # 英文游戏使用半角或弯引号
-        quote_match = re.match(r'^[「"“](.+?)[」"”]\s*(.+)$', text)
+        quote_match = re.match(r'^[「"“]?([^「"“」"”]+)[」"”]\s*(.+)$', text)
         if quote_match is not None:
             title = quote_match.group(1).strip()
             suffix = quote_match.group(2).strip()

@@ -139,7 +139,7 @@ class HollowEvalSpeedSettingInterface(VerticalScrollInterface, GroupIdMixin):
             content = '已完成刷取业绩 如错误可重置'
         else:
             content = gt('进入次数 本日: {}').format(self.run_record.daily_run_times)
-        self.run_record_opt.setContent(content)
+        self.run_record_opt.setContent(gt(content))
 
     def _on_reset_record_clicked(self) -> None:
         self.run_record.reset_for_weekly()
